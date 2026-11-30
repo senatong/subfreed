@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - Dyt
   type: vmess
-  server: 46.105.222.153
+  server: 46.105.222.157
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,7 +17,29 @@ proxies:
   servername: None
 - name: 🇫🇷 法国 (France) 02 - Dyt
   type: vmess
-  server: 23.162.152.127
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 03 - Dyt
+  type: vmess
+  server: 46.105.222.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 46.105.222.153
+- name: 🇫🇷 法国 (France) 04 - Dyt
+  type: vmess
+  server: 46.105.222.155
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -26,49 +48,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 03 - Dyt
+- name: 🇫🇷 法国 (France) 05 - Dyt
   type: ss
   server: 167.17.64.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 04 - Dyt
-  type: vless
-  server: 108.158.198.3
-  port: 443
-  uuid: 5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dkfsoyk9ju2as.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-- name: 🇫🇷 法国 (France) 05 - Dyt
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇫🇷 法国 (France) 06 - Dyt
-  type: ss
-  server: 38.109.228.110
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 07 - Dyt
-  type: ss
-  server: 23.162.152.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 08 - Dyt
   type: vmess
   server: 46.105.222.156
   port: 1270
@@ -79,36 +66,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇷 法国 (France) 09 - Dyt
-  type: vmess
-  server: 172.99.189.239
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 10 - Dyt
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 11 - Dyt
-  type: vmess
-  server: 79.137.99.183
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 12 - Dyt
+- name: 🇫🇷 法国 (France) 07 - Dyt
   type: vless
   server: 108.158.198.2
   port: 443
@@ -122,7 +80,47 @@ proxies:
     path: /
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
-- name: 🇫🇷 法国 (France) 13 - Dyt
+- name: 🇫🇷 法国 (France) 08 - Dyt
+  type: vmess
+  server: 23.162.152.127
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 09 - Dyt
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 10 - Dyt
+  type: ss
+  server: 23.162.152.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+- name: 🇫🇷 法国 (France) 11 - Dyt
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 12 - Dyt
   type: vmess
   server: 91.134.35.72
   port: 1270
@@ -133,7 +131,186 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 91.134.35.72
+- name: 🇫🇷 法国 (France) 13 - Dyt
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇫🇷 法国 (France) 14 - Dyt
+  type: vmess
+  server: 46.105.222.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇷 法国 (France) 15 - Dyt
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 16 - Dyt
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 17 - Dyt
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 46.105.222.157
+- name: 🇫🇷 法国 (France) 18 - Dyt
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 19 - Dyt
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 20 - Dyt
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 21 - Dyt
+  type: vmess
+  server: 162.19.82.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 162.19.82.57
+- name: 🇫🇷 法国 (France) 22 - Dyt
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 23 - Dyt
+  type: vmess
+  server: 172.99.189.239
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 24 - Dyt
+  type: vless
+  server: 54.37.136.194
+  port: 2053
+  uuid: 085537b0-9060-48a2-b6bc-4fe6ba71c802
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 25 - Dyt
+  type: vmess
+  server: 91.134.35.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 26 - Dyt
+  type: vmess
+  server: 79.137.99.183
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇷 法国 (France) 27 - Dyt
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 28 - Dyt
+  type: ss
+  server: 38.109.228.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 29 - Dyt
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 30 - Dyt
+  type: vmess
+  server: 23.162.152.127
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 31 - Dyt
   type: vmess
   server: 46.105.222.155
   port: 1270
@@ -144,9 +321,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇷 法国 (France) 15 - Dyt
+- name: 🇫🇷 法国 (France) 32 - Dyt
+  type: ss
+  server: leviko-fr5418.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 33 - Dyt
+  type: vless
+  server: v2ray.x0netbot.net
+  port: 20302
+  uuid: SoonTeam
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 34 - Dyt
   type: vmess
-  server: 46.105.222.157
+  server: 46.105.222.156
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -154,15 +346,137 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 16 - Dyt
+  servername: 46.105.222.156
+- name: 🇫🇷 法国 (France) 35 - Dyt
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 36 - Dyt
   type: ss
   server: 172.99.189.142
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 17 - Dyt
+- name: 🇫🇷 法国 (France) 37 - Dyt
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 46.105.222.155
+- name: 🇫🇷 法国 (France) 38 - Dyt
+  type: vless
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 39 - Dyt
+  type: vmess
+  server: 172.99.189.239
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 40 - Dyt
+  type: vless
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 41 - Dyt
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 🇫🇷 法国 (France) 42 - Dyt
+  type: vmess
+  server: 91.134.35.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 43 - Dyt
+  type: vmess
+  server: 172.99.189.239
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 44 - Dyt
+  type: vless
+  server: v2ray.x0netbot.net
+  port: 20302
+  uuid: SoonTeam
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 45 - Dyt
+  type: vless
+  server: v2ray.x0netbot.net
+  port: 20302
+  uuid: SoonTeam
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 46 - Dyt
+  type: ss
+  server: 38.109.228.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 47 - Dyt
+  type: vmess
+  server: 79.137.99.183
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 48 - Dyt
   type: vless
   server: 138.124.70.41
   port: 14430
@@ -175,6 +489,26 @@ proxies:
     path: /vless
     headers:
       Host: 138.124.70.41
+- name: 🇫🇷 法国 (France) 49 - Dyt
+  type: vmess
+  server: 162.19.82.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 50 - Dyt
+  type: vless
+  server: 45.80.215.8
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -197,6 +531,39 @@ proxy-groups:
   - 🇫🇷 法国 (France) 15 - Dyt
   - 🇫🇷 法国 (France) 16 - Dyt
   - 🇫🇷 法国 (France) 17 - Dyt
+  - 🇫🇷 法国 (France) 18 - Dyt
+  - 🇫🇷 法国 (France) 19 - Dyt
+  - 🇫🇷 法国 (France) 20 - Dyt
+  - 🇫🇷 法国 (France) 21 - Dyt
+  - 🇫🇷 法国 (France) 22 - Dyt
+  - 🇫🇷 法国 (France) 23 - Dyt
+  - 🇫🇷 法国 (France) 24 - Dyt
+  - 🇫🇷 法国 (France) 25 - Dyt
+  - 🇫🇷 法国 (France) 26 - Dyt
+  - 🇫🇷 法国 (France) 27 - Dyt
+  - 🇫🇷 法国 (France) 28 - Dyt
+  - 🇫🇷 法国 (France) 29 - Dyt
+  - 🇫🇷 法国 (France) 30 - Dyt
+  - 🇫🇷 法国 (France) 31 - Dyt
+  - 🇫🇷 法国 (France) 32 - Dyt
+  - 🇫🇷 法国 (France) 33 - Dyt
+  - 🇫🇷 法国 (France) 34 - Dyt
+  - 🇫🇷 法国 (France) 35 - Dyt
+  - 🇫🇷 法国 (France) 36 - Dyt
+  - 🇫🇷 法国 (France) 37 - Dyt
+  - 🇫🇷 法国 (France) 38 - Dyt
+  - 🇫🇷 法国 (France) 39 - Dyt
+  - 🇫🇷 法国 (France) 40 - Dyt
+  - 🇫🇷 法国 (France) 41 - Dyt
+  - 🇫🇷 法国 (France) 42 - Dyt
+  - 🇫🇷 法国 (France) 43 - Dyt
+  - 🇫🇷 法国 (France) 44 - Dyt
+  - 🇫🇷 法国 (France) 45 - Dyt
+  - 🇫🇷 法国 (France) 46 - Dyt
+  - 🇫🇷 法国 (France) 47 - Dyt
+  - 🇫🇷 法国 (France) 48 - Dyt
+  - 🇫🇷 法国 (France) 49 - Dyt
+  - 🇫🇷 法国 (France) 50 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -219,5 +586,38 @@ proxy-groups:
   - 🇫🇷 法国 (France) 15 - Dyt
   - 🇫🇷 法国 (France) 16 - Dyt
   - 🇫🇷 法国 (France) 17 - Dyt
+  - 🇫🇷 法国 (France) 18 - Dyt
+  - 🇫🇷 法国 (France) 19 - Dyt
+  - 🇫🇷 法国 (France) 20 - Dyt
+  - 🇫🇷 法国 (France) 21 - Dyt
+  - 🇫🇷 法国 (France) 22 - Dyt
+  - 🇫🇷 法国 (France) 23 - Dyt
+  - 🇫🇷 法国 (France) 24 - Dyt
+  - 🇫🇷 法国 (France) 25 - Dyt
+  - 🇫🇷 法国 (France) 26 - Dyt
+  - 🇫🇷 法国 (France) 27 - Dyt
+  - 🇫🇷 法国 (France) 28 - Dyt
+  - 🇫🇷 法国 (France) 29 - Dyt
+  - 🇫🇷 法国 (France) 30 - Dyt
+  - 🇫🇷 法国 (France) 31 - Dyt
+  - 🇫🇷 法国 (France) 32 - Dyt
+  - 🇫🇷 法国 (France) 33 - Dyt
+  - 🇫🇷 法国 (France) 34 - Dyt
+  - 🇫🇷 法国 (France) 35 - Dyt
+  - 🇫🇷 法国 (France) 36 - Dyt
+  - 🇫🇷 法国 (France) 37 - Dyt
+  - 🇫🇷 法国 (France) 38 - Dyt
+  - 🇫🇷 法国 (France) 39 - Dyt
+  - 🇫🇷 法国 (France) 40 - Dyt
+  - 🇫🇷 法国 (France) 41 - Dyt
+  - 🇫🇷 法国 (France) 42 - Dyt
+  - 🇫🇷 法国 (France) 43 - Dyt
+  - 🇫🇷 法国 (France) 44 - Dyt
+  - 🇫🇷 法国 (France) 45 - Dyt
+  - 🇫🇷 法国 (France) 46 - Dyt
+  - 🇫🇷 法国 (France) 47 - Dyt
+  - 🇫🇷 法国 (France) 48 - Dyt
+  - 🇫🇷 法国 (France) 49 - Dyt
+  - 🇫🇷 法国 (France) 50 - Dyt
 rules:
 - MATCH,PROXIES

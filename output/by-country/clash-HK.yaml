@@ -5,6 +5,81 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - Dyt
+  type: vless
+  server: 210.0.244.192
+  port: 443
+  uuid: e94942af-e33f-4b1b-8b36-c1a8518d71c3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - Dyt
+  type: vless
+  server: 210.0.244.192
+  port: 443
+  uuid: e94942af-e33f-4b1b-8b36-c1a8518d71c3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - Dyt
+  type: ss
+  server: 27.124.5.86
+  port: 8388
+  cipher: 2022-blake3-aes-256-gcm
+  password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - Dyt
+  type: vmess
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - Dyt
+  type: vmess
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - Dyt
+  type: vless
+  server: 210.0.244.192
+  port: 443
+  uuid: e94942af-e33f-4b1b-8b36-c1a8518d71c3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - Dyt
   type: vmess
   server: 47.244.120.197
   port: 44867
@@ -19,35 +94,55 @@ proxies:
     path: /arki
     headers:
       Host: 47.244.120.197
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - Dyt
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - Dyt
+  type: vless
+  server: 210.0.244.192
+  port: 443
+  uuid: bce79198-02ad-498a-82a1-cbf913a70bf3
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - Dyt
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  reality-opts:
+    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - Dyt
+  type: vless
+  server: 210.0.244.192
+  port: 443
+  uuid: 4048a93b-5d89-485e-95e7-617b73041d98
   udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - Dyt
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - Dyt
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - Dyt
   type: ss
   server: 27.124.5.86
   port: 8388
   cipher: 2022-blake3-aes-256-gcm
   password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
   udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - Dyt
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +152,14 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 02 - Dyt
   - 🇭🇰 中国香港 (Hong Kong) 03 - Dyt
   - 🇭🇰 中国香港 (Hong Kong) 04 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 05 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 06 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 07 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 08 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 09 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 10 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 11 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 12 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +169,13 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 02 - Dyt
   - 🇭🇰 中国香港 (Hong Kong) 03 - Dyt
   - 🇭🇰 中国香港 (Hong Kong) 04 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 05 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 06 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 07 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 08 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 09 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 10 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 11 - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 12 - Dyt
 rules:
 - MATCH,PROXIES
