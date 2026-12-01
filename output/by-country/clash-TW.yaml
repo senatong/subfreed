@@ -17,31 +17,17 @@ proxies:
     path: /adac6223
     headers:
       Host: 156.245.236.104
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - Dyt
-  type: vless
-  server: 166.0.198.22
-  port: 443
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 - Dyt
-  - 🇹🇼 中国台湾 (Taiwan) 02 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 - Dyt
-  - 🇹🇼 中国台湾 (Taiwan) 02 - Dyt
 rules:
 - MATCH,PROXIES

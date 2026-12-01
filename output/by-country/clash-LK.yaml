@@ -45,7 +45,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 04 - Dyt
   type: vless
-  server: 170.114.45.6
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -58,7 +58,46 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 05 - Dyt
   type: vless
-  server: support.zoom.us
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 06 - Dyt
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 07 - Dyt
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 08 - Dyt
+  type: vless
+  server: 170.114.45.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -79,6 +118,9 @@ proxy-groups:
   - 🇱🇰 LK 03 - Dyt
   - 🇱🇰 LK 04 - Dyt
   - 🇱🇰 LK 05 - Dyt
+  - 🇱🇰 LK 06 - Dyt
+  - 🇱🇰 LK 07 - Dyt
+  - 🇱🇰 LK 08 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -89,5 +131,8 @@ proxy-groups:
   - 🇱🇰 LK 03 - Dyt
   - 🇱🇰 LK 04 - Dyt
   - 🇱🇰 LK 05 - Dyt
+  - 🇱🇰 LK 06 - Dyt
+  - 🇱🇰 LK 07 - Dyt
+  - 🇱🇰 LK 08 - Dyt
 rules:
 - MATCH,PROXIES
