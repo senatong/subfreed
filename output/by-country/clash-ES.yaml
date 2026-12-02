@@ -13,29 +13,48 @@ proxies:
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 02 - Dyt
   type: vless
-  server: 196.196.149.80
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: 7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30
-  servername: b3cd32g.es1.h1clayd.click
-  client-fingerprint: chrome
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: safari
 - name: 🇪🇸 西班牙 (Spain) 03 - Dyt
   type: vless
-  server: 212.227.235.66
-  port: 2053
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  server: 194.87.45.118
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-  servername: www.apple.com
-  client-fingerprint: chrome
+    public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
+  servername: 3146e2t.es15.h1clayd.shop
+  client-fingerprint: firefox
 - name: 🇪🇸 西班牙 (Spain) 04 - Dyt
+  type: ss
+  server: 108.181.121.178
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 05 - Dyt
+  type: vless
+  server: 132.243.163.247
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
+  servername: 3146e2t.es10.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 06 - Dyt
   type: vless
   server: 212.227.235.66
   port: 2053
@@ -46,7 +65,7 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,6 +75,8 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 02 - Dyt
   - 🇪🇸 西班牙 (Spain) 03 - Dyt
   - 🇪🇸 西班牙 (Spain) 04 - Dyt
+  - 🇪🇸 西班牙 (Spain) 05 - Dyt
+  - 🇪🇸 西班牙 (Spain) 06 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -65,5 +86,7 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 02 - Dyt
   - 🇪🇸 西班牙 (Spain) 03 - Dyt
   - 🇪🇸 西班牙 (Spain) 04 - Dyt
+  - 🇪🇸 西班牙 (Spain) 05 - Dyt
+  - 🇪🇸 西班牙 (Spain) 06 - Dyt
 rules:
 - MATCH,PROXIES

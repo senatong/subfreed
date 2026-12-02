@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇬 EG 01 - Dyt",
-        "🇪🇬 EG 02 - Dyt"
+        "🇱🇹 LT 01 - Dyt",
+        "🇱🇹 LT 02 - Dyt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇬 EG 01 - Dyt",
-        "🇪🇬 EG 02 - Dyt"
+        "🇱🇹 LT 01 - Dyt",
+        "🇱🇹 LT 02 - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },
