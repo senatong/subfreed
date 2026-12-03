@@ -20,21 +20,21 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - Dyt
   type: vless
-  server: 8.47.69.0
+  server: 104.16.10.2
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /vl-53580685
+    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 03 - Dyt
   type: vless
-  server: 104.21.219.160
+  server: 104.27.0.1
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -48,46 +48,32 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 04 - Dyt
   type: vless
-  server: 104.24.225.89
+  server: 104.16.10.72
   port: 443
-  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: GhzO7q51sn2b5e2I1670V7dmx.paGES.DEv
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /vl/c5R0DRvdSoEZO90UjW3StIJxLpFWZod?ed=2560
+    path: /tyxyws
     headers:
-      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 05 - Dyt
   type: vless
-  server: 172.64.155.209
+  server: 162.159.254.3
   port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sinavm2.soft10.ir
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /tyxyws
     headers:
-      Host: sinavm2.soft10.ir
-- name: 🌐 其他地区 (Other) 06 - Dyt
-  type: vless
-  server: 104.18.32.47
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sinavm2.soft10.ir
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -98,7 +84,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - Dyt
   - 🌐 其他地区 (Other) 04 - Dyt
   - 🌐 其他地区 (Other) 05 - Dyt
-  - 🌐 其他地区 (Other) 06 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -109,6 +94,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - Dyt
   - 🌐 其他地区 (Other) 04 - Dyt
   - 🌐 其他地区 (Other) 05 - Dyt
-  - 🌐 其他地区 (Other) 06 - Dyt
 rules:
 - MATCH,PROXIES
