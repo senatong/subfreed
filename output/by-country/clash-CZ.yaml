@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - Dyt
   type: vless
-  server: 162.159.152.4
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rayan-007.maxima.dpdns.org
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rayan-007.maxima.dpdns.org
-- name: 🇨🇿 CZ 02 - Dyt
-  type: vless
   server: 138.124.37.18
   port: 443
   uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
@@ -30,6 +16,20 @@ proxies:
     public-key: mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY
   servername: de-modx.nodexphere.net
   client-fingerprint: firefox
+- name: 🇨🇿 CZ 02 - Dyt
+  type: vless
+  server: 153.76.190.31
+  port: 2083
+  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 153.76.190.31
 proxy-groups:
 - name: PROXIES
   type: select
