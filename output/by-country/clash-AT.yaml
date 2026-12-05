@@ -16,12 +16,16 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 02 - Dyt
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇦🇹 AT 03 - Dyt
   type: ss
   server: 82.110.60.9
@@ -39,7 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 05 - Dyt
   type: vmess
   server: 154.47.19.225
@@ -50,7 +54,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 06 - Dyt
   type: vmess
   server: 154.47.19.225
@@ -63,34 +67,30 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 07 - Dyt
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 08 - Dyt
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 09 - Dyt
   type: ss
   server: 152.53.1.57
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
-- name: 🇦🇹 AT 08 - Dyt
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 09 - Dyt
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇦🇹 AT 10 - Dyt
   type: vmess
   server: 154.47.19.225
@@ -103,24 +103,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 11 - Dyt
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 12 - Dyt
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 13 - Dyt
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -147,8 +129,6 @@ proxy-groups:
   - 🇦🇹 AT 09 - Dyt
   - 🇦🇹 AT 10 - Dyt
   - 🇦🇹 AT 11 - Dyt
-  - 🇦🇹 AT 12 - Dyt
-  - 🇦🇹 AT 13 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -165,7 +145,5 @@ proxy-groups:
   - 🇦🇹 AT 09 - Dyt
   - 🇦🇹 AT 10 - Dyt
   - 🇦🇹 AT 11 - Dyt
-  - 🇦🇹 AT 12 - Dyt
-  - 🇦🇹 AT 13 - Dyt
 rules:
 - MATCH,PROXIES
