@@ -6,15 +6,6 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - Dyt
   type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 02 - Dyt
-  type: vless
   server: 45.145.56.134
   port: 443
   uuid: 881ae950-6a86-491e-aa90-7087d243637c
@@ -22,6 +13,15 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 02 - Dyt
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 03 - Dyt
   type: vless
   server: 45.145.56.134
@@ -33,25 +33,22 @@ proxies:
   servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 04 - Dyt
   type: vless
-  server: 196.196.148.85
+  server: 45.145.56.45
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 05 - Dyt
   type: vless
-  server: 45.145.56.134
+  server: 45.145.56.45
   port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: de5.omgcloud.ru
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 06 - Dyt
   type: vless
   server: 45.145.56.134
@@ -61,52 +58,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: de5.omgcloud.ru
-- name: 🇸🇨 SC 07 - Dyt
-  type: vless
-  server: 45.145.56.87
-  port: 443
-  uuid: 6ff8a124-831e-457f-b63b-1a87f82fe2cf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: de.omgcloud.ru
-- name: 🇸🇨 SC 08 - Dyt
-  type: vless
-  server: 154.211.8.227
-  port: 2087
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxy-34l.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxy-34l.pages.dev
-- name: 🇸🇨 SC 09 - Dyt
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 10 - Dyt
-  type: vless
-  server: 154.218.15.250
-  port: 2083
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxy-1cu.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxy-1cu.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -118,10 +69,6 @@ proxy-groups:
   - 🇸🇨 SC 04 - Dyt
   - 🇸🇨 SC 05 - Dyt
   - 🇸🇨 SC 06 - Dyt
-  - 🇸🇨 SC 07 - Dyt
-  - 🇸🇨 SC 08 - Dyt
-  - 🇸🇨 SC 09 - Dyt
-  - 🇸🇨 SC 10 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -133,9 +80,5 @@ proxy-groups:
   - 🇸🇨 SC 04 - Dyt
   - 🇸🇨 SC 05 - Dyt
   - 🇸🇨 SC 06 - Dyt
-  - 🇸🇨 SC 07 - Dyt
-  - 🇸🇨 SC 08 - Dyt
-  - 🇸🇨 SC 09 - Dyt
-  - 🇸🇨 SC 10 - Dyt
 rules:
 - MATCH,PROXIES

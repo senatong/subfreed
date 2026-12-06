@@ -6,21 +6,18 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - Dyt
   type: vless
-  server: e60764t.pl2.safetunn.shop
+  server: 144.31.171.12
   port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
-  servername: e60764t.pl2.safetunn.shop
-  client-fingerprint: chrome
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 02 - Dyt
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.12
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
@@ -45,6 +42,15 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 05 - Dyt
   type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 06 - Dyt
+  type: vless
   server: 144.31.171.1
   port: 443
   uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
@@ -52,11 +58,11 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 06 - Dyt
+- name: 🇵🇱 PL 07 - Dyt
   type: vless
-  server: 144.31.171.12
+  server: 144.31.171.20
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
@@ -72,6 +78,7 @@ proxy-groups:
   - 🇵🇱 PL 04 - Dyt
   - 🇵🇱 PL 05 - Dyt
   - 🇵🇱 PL 06 - Dyt
+  - 🇵🇱 PL 07 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -83,5 +90,6 @@ proxy-groups:
   - 🇵🇱 PL 04 - Dyt
   - 🇵🇱 PL 05 - Dyt
   - 🇵🇱 PL 06 - Dyt
+  - 🇵🇱 PL 07 - Dyt
 rules:
 - MATCH,PROXIES
