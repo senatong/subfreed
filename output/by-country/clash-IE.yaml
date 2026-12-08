@@ -11,26 +11,17 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: 6bfIEo8ZyJycDRxH
   udp: true
-- name: 🇮🇪 IE 02 - Dyt
-  type: ss
-  server: 52.236.66.41
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 6bfIEo8ZyJycDRxH
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇪 IE 01 - Dyt
-  - 🇮🇪 IE 02 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇮🇪 IE 01 - Dyt
-  - 🇮🇪 IE 02 - Dyt
 rules:
 - MATCH,PROXIES
