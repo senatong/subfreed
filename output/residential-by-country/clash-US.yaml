@@ -4,29 +4,26 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 LT 01 - Dyt
+- name: 🇺🇸 美国 (United States) 01 (家宽) - Dyt
   type: vless
-  server: bdc5a0t.lt3.h1clayd.click
+  server: 2.27.243.120
   port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt3.h1clayd.click
-  client-fingerprint: firefox
+  servername: germanyhetz.onlineblog.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 LT 01 - Dyt
+  - 🇺🇸 美国 (United States) 01 (家宽) - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 LT 01 - Dyt
+  - 🇺🇸 美国 (United States) 01 (家宽) - Dyt
 rules:
 - MATCH,PROXIES

@@ -25,6 +25,15 @@ proxies:
     path: /
     headers:
       Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 03 - Dyt
+  type: vless
+  server: 81.177.219.9
+  port: 443
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: qospnctxoflmacqsro.fcloudservices.site
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,6 +41,7 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - Dyt
   - 🇷🇺 俄罗斯 (Russia) 02 - Dyt
+  - 🇷🇺 俄罗斯 (Russia) 03 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -39,5 +49,6 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - Dyt
   - 🇷🇺 俄罗斯 (Russia) 02 - Dyt
+  - 🇷🇺 俄罗斯 (Russia) 03 - Dyt
 rules:
 - MATCH,PROXIES
