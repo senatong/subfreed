@@ -5,22 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - Dyt
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  type: vmess
+  server: 38.55.96.246
+  port: 2082
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: speedtest.net
+  network: ws
+  ws-opts:
+    path: /vmess
+    headers:
+      Host: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - Dyt
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - Dyt
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -32,9 +31,16 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: ''
     headers:
       Host: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - Dyt
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - Dyt
   type: vmess
   server: 156.245.232.239
@@ -49,14 +55,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: 156.245.232.239
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - Dyt
-  type: ss
-  server: 38.207.142.92
-  port: 3443
-  cipher: chacha20-ietf-poly1305
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  udp: true
+      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -66,7 +65,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 02 - Dyt
   - 🇭🇰 中国香港 (Hong Kong) 03 - Dyt
   - 🇭🇰 中国香港 (Hong Kong) 04 - Dyt
-  - 🇭🇰 中国香港 (Hong Kong) 05 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -76,6 +74,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 02 - Dyt
   - 🇭🇰 中国香港 (Hong Kong) 03 - Dyt
   - 🇭🇰 中国香港 (Hong Kong) 04 - Dyt
-  - 🇭🇰 中国香港 (Hong Kong) 05 - Dyt
 rules:
 - MATCH,PROXIES

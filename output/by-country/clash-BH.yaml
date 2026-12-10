@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 IE 01 - Dyt
+- name: 🇧🇭 BH 01 - Dyt
   type: ss
-  server: 40.112.65.152
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: xkGgYccTJ8ngwNAg
+  server: 16.192.160.83
+  port: 21655
+  cipher: 2022-blake3-aes-256-gcm
+  password: xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
   udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 IE 01 - Dyt
+  - 🇧🇭 BH 01 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 IE 01 - Dyt
+  - 🇧🇭 BH 01 - Dyt
 rules:
 - MATCH,PROXIES
