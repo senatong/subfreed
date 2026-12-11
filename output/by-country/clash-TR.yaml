@@ -5,30 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - Dyt
-  type: vless
-  server: 104.17.116.71
-  port: 8443
-  uuid: 50414e45-4c5f-5a45-5553-64fa4cf9e334
+  type: ss
+  server: 45.92.219.110
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ztzo10e1uczs.pasargad7.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/64fa4cf9e334/loc-0
-    headers:
-      Host: ztzo10e1uczs.pasargad7.workers.dev
+- name: 🇹🇷 土耳其 (Turkey) 02 - Dyt
+  type: ss
+  server: trtn.fusetea.ir
+  port: 4050
+  cipher: chacha20-ietf-poly1305
+  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - Dyt
+  - 🇹🇷 土耳其 (Turkey) 02 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - Dyt
+  - 🇹🇷 土耳其 (Turkey) 02 - Dyt
 rules:
 - MATCH,PROXIES

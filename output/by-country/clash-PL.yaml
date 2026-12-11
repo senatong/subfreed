@@ -6,9 +6,9 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - Dyt
   type: vless
-  server: 144.31.171.1
+  server: 144.31.171.20
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
@@ -24,9 +24,9 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - Dyt
   type: vless
-  server: 144.31.171.12
+  server: 144.31.171.20
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
@@ -40,48 +40,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 05 - Dyt
-  type: vless
-  server: 84.75.64.244
-  port: 443
-  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
-  servername: 619d4dt.pl12.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 06 - Dyt
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 07 - Dyt
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 08 - Dyt
-  type: vless
-  server: 619d4dt.pl12.safetunn.shop
-  port: 443
-  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
-  servername: 619d4dt.pl12.safetunn.shop
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -91,10 +49,6 @@ proxy-groups:
   - 🇵🇱 PL 02 - Dyt
   - 🇵🇱 PL 03 - Dyt
   - 🇵🇱 PL 04 - Dyt
-  - 🇵🇱 PL 05 - Dyt
-  - 🇵🇱 PL 06 - Dyt
-  - 🇵🇱 PL 07 - Dyt
-  - 🇵🇱 PL 08 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -104,9 +58,5 @@ proxy-groups:
   - 🇵🇱 PL 02 - Dyt
   - 🇵🇱 PL 03 - Dyt
   - 🇵🇱 PL 04 - Dyt
-  - 🇵🇱 PL 05 - Dyt
-  - 🇵🇱 PL 06 - Dyt
-  - 🇵🇱 PL 07 - Dyt
-  - 🇵🇱 PL 08 - Dyt
 rules:
 - MATCH,PROXIES
