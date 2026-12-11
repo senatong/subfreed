@@ -15,7 +15,7 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇪🇸 西班牙 (Spain) 02 - Dyt
   type: vless
   server: 212.227.235.66
@@ -36,17 +36,12 @@ proxies:
   password: qItG8SueYQcP
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 04 - Dyt
-  type: vless
-  server: 212.227.235.66
-  port: 2053
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  type: ss
+  server: 108.181.121.178
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-  servername: www.apple.com
-  client-fingerprint: edge
 - name: 🇪🇸 西班牙 (Spain) 05 - Dyt
   type: vless
   server: 212.227.235.66
@@ -70,32 +65,8 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇪🇸 西班牙 (Spain) 07 - Dyt
-  type: vless
-  server: 212.227.235.66
-  port: 2053
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-  servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 08 - Dyt
-  type: vless
-  server: 212.227.235.66
-  port: 2053
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 09 - Dyt
+- name: 🇪🇸 西班牙 (Spain) 07 - Dyt
   type: vless
   server: 212.227.235.66
   port: 2053
@@ -119,8 +90,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 05 - Dyt
   - 🇪🇸 西班牙 (Spain) 06 - Dyt
   - 🇪🇸 西班牙 (Spain) 07 - Dyt
-  - 🇪🇸 西班牙 (Spain) 08 - Dyt
-  - 🇪🇸 西班牙 (Spain) 09 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -133,7 +102,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 05 - Dyt
   - 🇪🇸 西班牙 (Spain) 06 - Dyt
   - 🇪🇸 西班牙 (Spain) 07 - Dyt
-  - 🇪🇸 西班牙 (Spain) 08 - Dyt
-  - 🇪🇸 西班牙 (Spain) 09 - Dyt
 rules:
 - MATCH,PROXIES
