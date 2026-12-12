@@ -5,40 +5,64 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - Dyt
-  type: vmess
-  server: 104.27.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /ws
+    path: /
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 02 - Dyt
-  type: vmess
-  server: 104.18.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 03 - Dyt
   type: vless
-  server: 162.159.254.3
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 04 - Dyt
+  type: vless
+  server: 172.64.150.13
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 05 - Dyt
+  type: vless
+  server: 172.67.156.147
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -50,6 +74,116 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 06 - Dyt
+  type: vless
+  server: 172.67.74.177
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 07 - Dyt
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 08 - Dyt
+  type: vless
+  server: 172.64.150.205
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 09 - Dyt
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🌐 其他地区 (Other) 10 - Dyt
+  type: vless
+  server: 104.17.145.43
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 11 - Dyt
+  type: vless
+  server: 104.26.14.111
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 12 - Dyt
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🌐 其他地区 (Other) 13 - Dyt
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 proxy-groups:
 - name: PROXIES
   type: select
@@ -58,6 +192,16 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - Dyt
   - 🌐 其他地区 (Other) 02 - Dyt
   - 🌐 其他地区 (Other) 03 - Dyt
+  - 🌐 其他地区 (Other) 04 - Dyt
+  - 🌐 其他地区 (Other) 05 - Dyt
+  - 🌐 其他地区 (Other) 06 - Dyt
+  - 🌐 其他地区 (Other) 07 - Dyt
+  - 🌐 其他地区 (Other) 08 - Dyt
+  - 🌐 其他地区 (Other) 09 - Dyt
+  - 🌐 其他地区 (Other) 10 - Dyt
+  - 🌐 其他地区 (Other) 11 - Dyt
+  - 🌐 其他地区 (Other) 12 - Dyt
+  - 🌐 其他地区 (Other) 13 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +210,15 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - Dyt
   - 🌐 其他地区 (Other) 02 - Dyt
   - 🌐 其他地区 (Other) 03 - Dyt
+  - 🌐 其他地区 (Other) 04 - Dyt
+  - 🌐 其他地区 (Other) 05 - Dyt
+  - 🌐 其他地区 (Other) 06 - Dyt
+  - 🌐 其他地区 (Other) 07 - Dyt
+  - 🌐 其他地区 (Other) 08 - Dyt
+  - 🌐 其他地区 (Other) 09 - Dyt
+  - 🌐 其他地区 (Other) 10 - Dyt
+  - 🌐 其他地区 (Other) 11 - Dyt
+  - 🌐 其他地区 (Other) 12 - Dyt
+  - 🌐 其他地区 (Other) 13 - Dyt
 rules:
 - MATCH,PROXIES

@@ -22,42 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
-- name: 🇸🇨 SC 03 - Dyt
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 04 - Dyt
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 05 - Dyt
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 06 - Dyt
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,10 +29,6 @@ proxy-groups:
   - AUTO
   - 🇸🇨 SC 01 - Dyt
   - 🇸🇨 SC 02 - Dyt
-  - 🇸🇨 SC 03 - Dyt
-  - 🇸🇨 SC 04 - Dyt
-  - 🇸🇨 SC 05 - Dyt
-  - 🇸🇨 SC 06 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -76,9 +36,5 @@ proxy-groups:
   proxies:
   - 🇸🇨 SC 01 - Dyt
   - 🇸🇨 SC 02 - Dyt
-  - 🇸🇨 SC 03 - Dyt
-  - 🇸🇨 SC 04 - Dyt
-  - 🇸🇨 SC 05 - Dyt
-  - 🇸🇨 SC 06 - Dyt
 rules:
 - MATCH,PROXIES

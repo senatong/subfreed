@@ -5,35 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - Dyt
-  type: vless
-  server: 104.26.0.1
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 02 - Dyt
-  type: vless
-  server: xray-vless.apps.opsily.com
-  port: 443
-  uuid: 9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10
+  type: vmess
+  server: 193.108.119.87
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xray-vless.apps.opsily.com
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: xray-vless.apps.opsily.com
-- name: 🇩🇪 德国 (Germany) 03 - Dyt
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 02 - Dyt
   type: vless
-  server: 179.254.166.6
+  server: voucherportal.cleanfoodshop.org
   port: 443
   uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
   udp: true
@@ -44,59 +28,53 @@ proxies:
   ws-opts:
     path: /media/ws/
     headers:
-      Host: 179.254.166.6
-- name: 🇩🇪 德国 (Germany) 04 - Dyt
+      Host: voucherportal.cleanfoodshop.org
+- name: 🇩🇪 德国 (Germany) 03 - Dyt
   type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: st3b6e5.rumedia-cdn.com
   network: ws
   ws-opts:
-    path: /
+    path: /cdn/v3/live
     headers:
-      Host: site.check-looks.space
+      Host: st3b6e5.rumedia-cdn.com
+- name: 🇩🇪 德国 (Germany) 04 - Dyt
+  type: vmess
+  server: 193.108.119.87
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇩🇪 德国 (Germany) 05 - Dyt
   type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: hy.cksurge.ir
+  servername: kuruish.org
 - name: 🇩🇪 德国 (Germany) 06 - Dyt
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
+  servername: xmfhlpy.com
 - name: 🇩🇪 德国 (Germany) 07 - Dyt
-  type: vless
-  server: 45.131.4.255
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 08 - Dyt
   type: vmess
   server: 185.177.229.95
   port: 1270
@@ -106,10 +84,71 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 08 - Dyt
+  type: vmess
+  server: 193.108.119.87
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇩🇪 德国 (Germany) 09 - Dyt
   type: vless
-  server: 104.18.0.1
+  server: voucherportal.cleanfoodshop.org
+  port: 443
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: voucherportal.cleanfoodshop.org
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: voucherportal.cleanfoodshop.org
+- name: 🇩🇪 德国 (Germany) 10 - Dyt
+  type: vmess
+  server: 193.108.119.87
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 11 - Dyt
+  type: vless
+  server: spindle.filnex.baby
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: elderglade.elvano.website
+  network: ws
+  ws-opts:
+    path: /api/de5/stream
+    headers:
+      Host: spindle.filnex.baby
+- name: 🇩🇪 德国 (Germany) 12 - Dyt
+  type: vmess
+  server: 185.177.229.95
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 13 - Dyt
+  type: vless
+  server: eu02.123450908.xyz
   port: 2052
   uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
@@ -120,28 +159,248 @@ proxies:
     path: /rain1226
     headers:
       Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 10 - Dyt
-  type: ss
-  server: 57.129.113.16
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  udp: true
-- name: 🇩🇪 德国 (Germany) 11 - Dyt
-  type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+- name: 🇩🇪 德国 (Germany) 14 - Dyt
+  type: vmess
+  server: 185.177.229.95
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 15 - Dyt
+  type: vless
+  server: 83.243.86.189
+  port: 443
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+  servername: www.tradingview.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 16 - Dyt
+  type: ss
+  server: 3.9.165.54
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 17 - Dyt
+  type: ss
+  server: 3.252.125.160
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 18 - Dyt
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 19 - Dyt
+  type: vless
+  server: 185.18.250.2
+  port: 443
+  uuid: af51de25-32ab-49d1-b3b1-8e22ae93b2a2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: worker3.yeliko7287.workers.dev
+  network: ws
+  ws-opts:
+    path: /6q9UJmS2CckAEFb1
+    headers:
+      Host: worker3.yeliko7287.workers.dev
+- name: 🇩🇪 德国 (Germany) 20 - Dyt
+  type: vless
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hy.cksurge.ir
+- name: 🇩🇪 德国 (Germany) 21 - Dyt
+  type: vless
+  server: leviko-de7022.shopingggg.ir
+  port: 443
+  uuid: b8eeb3e8-0049-5247-e2d1-cc1f3bb81928
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU
+  servername: deepl.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 22 - Dyt
+  type: vless
+  server: leviko-de7022.shopingggg.ir
+  port: 443
+  uuid: b8eeb3e8-0049-5247-e2d1-cc1f3bb81928
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU
+  servername: deepl.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 23 - Dyt
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 24 - Dyt
+  type: vless
+  server: mintleaf.moltex.click
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: mintleaf.moltex.click
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: mintleaf.moltex.click
+- name: 🇩🇪 德国 (Germany) 25 - Dyt
+  type: ss
+  server: 13.37.225.213
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 26 - Dyt
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 27 - Dyt
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 28 - Dyt
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 29 - Dyt
+  type: vmess
+  server: 185.177.229.95
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 30 - Dyt
+  type: ss
+  server: 13.38.75.169
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 31 - Dyt
+  type: ss
+  server: 136.176.66.193
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
+  udp: true
+- name: 🇩🇪 德国 (Germany) 32 - Dyt
+  type: ss
+  server: 54.194.198.81
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 33 - Dyt
+  type: vless
+  server: london1.herfeishoo20.com
+  port: 443
+  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
+  udp: true
+  tls: false
+  skip-cert-verify: true
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 12 - Dyt
+      Host: london1.herfeishoo20.com
+- name: 🇩🇪 德国 (Germany) 34 - Dyt
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 35 - Dyt
+  type: vless
+  server: 45.145.40.35
+  port: 443
+  uuid: b8eeb3e8-0049-5247-e2d1-cc1f3bb81928
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU
+  servername: deepl.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 36 - Dyt
+  type: vless
+  server: 45.145.40.35
+  port: 443
+  uuid: b8eeb3e8-0049-5247-e2d1-cc1f3bb81928
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU
+  servername: deepl.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 37 - Dyt
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 38 - Dyt
   type: vless
   server: 191.217.215.228
   port: 2096
@@ -155,23 +414,74 @@ proxies:
     path: /cdn/v3/live
     headers:
       Host: 191.217.215.228
-- name: 🇩🇪 德国 (Germany) 13 - Dyt
-  type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 39 - Dyt
+  type: vmess
+  server: 185.177.229.95
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇩🇪 德国 (Germany) 14 - Dyt
-  type: ss
-  server: 80.253.251.2
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
-  udp: true
-- name: 🇩🇪 德国 (Germany) 15 - Dyt
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 40 - Dyt
   type: vless
-  server: 46.4.48.43
+  server: sienna.merlano.monster
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sienna.merlano.monster
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: sienna.merlano.monster
+- name: 🇩🇪 德国 (Germany) 41 - Dyt
+  type: vless
+  server: london1.herfeishoo20.com
+  port: 443
+  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: varzesh3.com
+- name: 🇩🇪 德国 (Germany) 42 - Dyt
+  type: vless
+  server: london1.herfeishoo20.com
+  port: 443
+  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: london1.herfeishoo20.com
+- name: 🇩🇪 德国 (Germany) 43 - Dyt
+  type: vless
+  server: spindle.filnex.baby
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: elderglade.elvano.website
+  network: ws
+  ws-opts:
+    path: /api/de5/stream
+    headers:
+      Host: spindle.filnex.baby
+- name: 🇩🇪 德国 (Germany) 44 - Dyt
+  type: vless
+  server: xray-vless.apps.opsily.com
   port: 443
   uuid: 9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10
   udp: true
@@ -183,223 +493,7 @@ proxies:
     path: /vless
     headers:
       Host: xray-vless.apps.opsily.com
-- name: 🇩🇪 德国 (Germany) 16 - Dyt
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kuruish.org
-- name: 🇩🇪 德国 (Germany) 17 - Dyt
-  type: vless
-  server: 45.131.4.255
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 18 - Dyt
-  type: vmess
-  server: 216.106.187.137
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: 🇩🇪 德国 (Germany) 19 - Dyt
-  type: vmess
-  server: 178.105.180.142
-  port: 4443
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 20 - Dyt
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 21 - Dyt
-  type: vless
-  server: 104.24.9.103
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 22 - Dyt
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hy.cksurge.ir
-- name: 🇩🇪 德国 (Germany) 23 - Dyt
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 24 - Dyt
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 25 - Dyt
-  type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: st3b6e5.rumedia-cdn.com
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 26 - Dyt
-  type: vless
-  server: 104.26.14.111
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 27 - Dyt
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kuruish.org
-- name: 🇩🇪 德国 (Germany) 28 - Dyt
-  type: ss
-  server: 136.176.66.193
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-  udp: true
-- name: 🇩🇪 德国 (Germany) 29 - Dyt
-  type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: st3b6e5.rumedia-cdn.com
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 30 - Dyt
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 31 - Dyt
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hy.cksurge.ir
-- name: 🇩🇪 德国 (Germany) 32 - Dyt
-  type: vless
-  server: 57.129.41.216
-  port: 80
-  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: OV-Germany1.09vpn.com
-- name: 🇩🇪 德国 (Germany) 33 - Dyt
-  type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 34 - Dyt
+- name: 🇩🇪 德国 (Germany) 45 - Dyt
   type: vless
   server: 104.17.3.81
   port: 2083
@@ -413,83 +507,99 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 35 - Dyt
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇩🇪 德国 (Germany) 46 - Dyt
+  type: ss
+  server: 54.154.184.35
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 36 - Dyt
+- name: 🇩🇪 德国 (Germany) 47 - Dyt
   type: vless
-  server: 162.159.152.118
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 179.254.166.6
+  port: 443
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: voucherportal.cleanfoodshop.org
   network: ws
   ws-opts:
-    path: /
+    path: /media/ws/
     headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 37 - Dyt
+      Host: 179.254.166.6
+- name: 🇩🇪 德国 (Germany) 48 - Dyt
   type: vless
-  server: 172.64.150.205
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: kuruish.org
+- name: 🇩🇪 德国 (Germany) 49 - Dyt
+  type: ss
+  server: 34.240.190.51
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 50 - Dyt
+  type: vless
+  server: mintleaf.moltex.click
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: mintleaf.moltex.click
   network: ws
   ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path: /api/de4/stream
     headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 38 - Dyt
-  type: ss
-  server: 136.176.66.193
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-  udp: true
-- name: 🇩🇪 德国 (Germany) 39 - Dyt
+      Host: mintleaf.moltex.click
+- name: 🇩🇪 德国 (Germany) 51 - Dyt
   type: vless
-  server: 83.243.86.189
+  server: sienna.merlano.monster
   port: 443
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
-  servername: www.tradingview.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 40 - Dyt
+  servername: sienna.merlano.monster
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: sienna.merlano.monster
+- name: 🇩🇪 德国 (Germany) 52 - Dyt
   type: ss
-  server: 13.36.169.59
+  server: 51.44.212.114
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: 🇩🇪 德国 (Germany) 41 - Dyt
-  type: vless
-  server: c3c488t.de27.hopnode.icu
+- name: 🇩🇪 德国 (Germany) 53 - Dyt
+  type: ss
+  server: 35.177.221.187
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-  servername: c3c488t.de27.hopnode.icu
-  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 54 - Dyt
+  type: ss
+  server: 108.131.68.131
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 55 - Dyt
+  type: ss
+  server: 15.236.226.83
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -536,6 +646,20 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 39 - Dyt
   - 🇩🇪 德国 (Germany) 40 - Dyt
   - 🇩🇪 德国 (Germany) 41 - Dyt
+  - 🇩🇪 德国 (Germany) 42 - Dyt
+  - 🇩🇪 德国 (Germany) 43 - Dyt
+  - 🇩🇪 德国 (Germany) 44 - Dyt
+  - 🇩🇪 德国 (Germany) 45 - Dyt
+  - 🇩🇪 德国 (Germany) 46 - Dyt
+  - 🇩🇪 德国 (Germany) 47 - Dyt
+  - 🇩🇪 德国 (Germany) 48 - Dyt
+  - 🇩🇪 德国 (Germany) 49 - Dyt
+  - 🇩🇪 德国 (Germany) 50 - Dyt
+  - 🇩🇪 德国 (Germany) 51 - Dyt
+  - 🇩🇪 德国 (Germany) 52 - Dyt
+  - 🇩🇪 德国 (Germany) 53 - Dyt
+  - 🇩🇪 德国 (Germany) 54 - Dyt
+  - 🇩🇪 德国 (Germany) 55 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -582,5 +706,19 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 39 - Dyt
   - 🇩🇪 德国 (Germany) 40 - Dyt
   - 🇩🇪 德国 (Germany) 41 - Dyt
+  - 🇩🇪 德国 (Germany) 42 - Dyt
+  - 🇩🇪 德国 (Germany) 43 - Dyt
+  - 🇩🇪 德国 (Germany) 44 - Dyt
+  - 🇩🇪 德国 (Germany) 45 - Dyt
+  - 🇩🇪 德国 (Germany) 46 - Dyt
+  - 🇩🇪 德国 (Germany) 47 - Dyt
+  - 🇩🇪 德国 (Germany) 48 - Dyt
+  - 🇩🇪 德国 (Germany) 49 - Dyt
+  - 🇩🇪 德国 (Germany) 50 - Dyt
+  - 🇩🇪 德国 (Germany) 51 - Dyt
+  - 🇩🇪 德国 (Germany) 52 - Dyt
+  - 🇩🇪 德国 (Germany) 53 - Dyt
+  - 🇩🇪 德国 (Germany) 54 - Dyt
+  - 🇩🇪 德国 (Germany) 55 - Dyt
 rules:
 - MATCH,PROXIES
