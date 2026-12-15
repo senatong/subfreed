@@ -15,16 +15,8 @@ proxies:
   reality-opts:
     public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇻🇳 VN 02 - Dyt
-  type: vless
-  server: 150.95.109.109
-  port: 2086
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇻🇳 VN 03 - Dyt
   type: vless
   server: 150.95.109.109
   port: 2086
@@ -39,7 +31,6 @@ proxy-groups:
   - AUTO
   - 🇻🇳 VN 01 - Dyt
   - 🇻🇳 VN 02 - Dyt
-  - 🇻🇳 VN 03 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,6 +38,5 @@ proxy-groups:
   proxies:
   - 🇻🇳 VN 01 - Dyt
   - 🇻🇳 VN 02 - Dyt
-  - 🇻🇳 VN 03 - Dyt
 rules:
 - MATCH,PROXIES

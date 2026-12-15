@@ -4,29 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇬 BG 01 - Dyt
+- name: 🇯🇵 日本 (Japan) 01 (家宽) - Dyt
   type: vless
-  server: p2real4.greewebservices.ir
-  port: 1340
-  uuid: 0dae9c97-b08e-498b-8d9e-84ac68b82cc1
+  server: 35.212.159.236
+  port: 59098
+  uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-  servername: play.googleapis.com
-  client-fingerprint: chrome
+    public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
+  servername: www.tesla.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇬 BG 01 - Dyt
+  - 🇯🇵 日本 (Japan) 01 (家宽) - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇬 BG 01 - Dyt
+  - 🇯🇵 日本 (Japan) 01 (家宽) - Dyt
 rules:
 - MATCH,PROXIES
