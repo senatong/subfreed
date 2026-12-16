@@ -5,17 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - Dyt
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-  servername: m.vk.com
-  client-fingerprint: edge
+  servername: 87.82.206.17
 - name: 🇱🇻 LV 02 - Dyt
   type: vmess
   server: 87.82.206.15
@@ -26,8 +25,96 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.82.206.15
 - name: 🇱🇻 LV 03 - Dyt
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
+- name: 🇱🇻 LV 04 - Dyt
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
+- name: 🇱🇻 LV 05 - Dyt
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.15
+- name: 🇱🇻 LV 06 - Dyt
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 07 - Dyt
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 08 - Dyt
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 09 - Dyt
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 10 - Dyt
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 11 - Dyt
   type: vmess
   server: 87.82.206.17
   port: 1270
@@ -46,6 +133,14 @@ proxy-groups:
   - 🇱🇻 LV 01 - Dyt
   - 🇱🇻 LV 02 - Dyt
   - 🇱🇻 LV 03 - Dyt
+  - 🇱🇻 LV 04 - Dyt
+  - 🇱🇻 LV 05 - Dyt
+  - 🇱🇻 LV 06 - Dyt
+  - 🇱🇻 LV 07 - Dyt
+  - 🇱🇻 LV 08 - Dyt
+  - 🇱🇻 LV 09 - Dyt
+  - 🇱🇻 LV 10 - Dyt
+  - 🇱🇻 LV 11 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,5 +149,13 @@ proxy-groups:
   - 🇱🇻 LV 01 - Dyt
   - 🇱🇻 LV 02 - Dyt
   - 🇱🇻 LV 03 - Dyt
+  - 🇱🇻 LV 04 - Dyt
+  - 🇱🇻 LV 05 - Dyt
+  - 🇱🇻 LV 06 - Dyt
+  - 🇱🇻 LV 07 - Dyt
+  - 🇱🇻 LV 08 - Dyt
+  - 🇱🇻 LV 09 - Dyt
+  - 🇱🇻 LV 10 - Dyt
+  - 🇱🇻 LV 11 - Dyt
 rules:
 - MATCH,PROXIES

@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - Dyt
   type: ss
-  server: 185.164.175.81
+  server: 178.94.237.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
