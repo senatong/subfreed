@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - Dyt",
-        "🇧🇩 BD 02 - Dyt"
+        "🇺🇸 美国 (United States) 01 (家宽) - Dyt",
+        "🇺🇸 美国 (United States) 02 (家宽) - Dyt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - Dyt",
-        "🇧🇩 BD 02 - Dyt"
+        "🇺🇸 美国 (United States) 01 (家宽) - Dyt",
+        "🇺🇸 美国 (United States) 02 (家宽) - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },

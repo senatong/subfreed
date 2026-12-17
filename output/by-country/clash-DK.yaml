@@ -4,10 +4,10 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇷 GR 01 - Dyt
+- name: 🇩🇰 DK 01 - Dyt
   type: vmess
-  server: 82.47.179.24
-  port: 11371
+  server: 149.88.109.2
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -20,12 +20,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇬🇷 GR 01 - Dyt
+  - 🇩🇰 DK 01 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇷 GR 01 - Dyt
+  - 🇩🇰 DK 01 - Dyt
 rules:
 - MATCH,PROXIES
