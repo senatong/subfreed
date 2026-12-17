@@ -38,6 +38,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 04 - Dyt
+  type: ss
+  server: 185.93.68.214
+  port: 2053
+  cipher: 2022-blake3-aes-128-gcm
+  password: E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww==
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 05 - Dyt
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -48,13 +55,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 05 - Dyt
-  type: ss
-  server: 185.93.68.214
-  port: 2053
-  cipher: 2022-blake3-aes-128-gcm
-  password: E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww==
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
