@@ -17,8 +17,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇳🇵 NP 02 - Dyt
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 04 - Dyt
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -72,6 +72,39 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 07 - Dyt
   type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 08 - Dyt
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 09 - Dyt
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 10 - Dyt
+  type: vmess
   server: 147.136.86.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -81,7 +114,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 08 - Dyt
+- name: 🇳🇵 NP 11 - Dyt
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -105,6 +138,9 @@ proxy-groups:
   - 🇳🇵 NP 06 - Dyt
   - 🇳🇵 NP 07 - Dyt
   - 🇳🇵 NP 08 - Dyt
+  - 🇳🇵 NP 09 - Dyt
+  - 🇳🇵 NP 10 - Dyt
+  - 🇳🇵 NP 11 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -118,5 +154,8 @@ proxy-groups:
   - 🇳🇵 NP 06 - Dyt
   - 🇳🇵 NP 07 - Dyt
   - 🇳🇵 NP 08 - Dyt
+  - 🇳🇵 NP 09 - Dyt
+  - 🇳🇵 NP 10 - Dyt
+  - 🇳🇵 NP 11 - Dyt
 rules:
 - MATCH,PROXIES

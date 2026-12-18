@@ -6,32 +6,74 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - Dyt
   type: vless
-  server: 104.18.0.1
+  server: cf.877774.xyz
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 4c6f143f-21df-3ac5-8ef0-385000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: plain.d346dgss.workers.dev
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /sync
     headers:
-      Host: jp3.yohototo.top
+      Host: plain.d346dgss.workers.dev
 - name: 🌐 其他地区 (Other) 02 - Dyt
   type: vless
-  server: 104.16.10.9
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 172.67.74.177
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 03 - Dyt
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /??ed=2048#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 04 - Dyt
+  type: vless
+  server: 104.16.117.43
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 05 - Dyt
+  type: vless
+  server: 104.26.14.111
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +81,9 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - Dyt
   - 🌐 其他地区 (Other) 02 - Dyt
+  - 🌐 其他地区 (Other) 03 - Dyt
+  - 🌐 其他地区 (Other) 04 - Dyt
+  - 🌐 其他地区 (Other) 05 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +91,8 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - Dyt
   - 🌐 其他地区 (Other) 02 - Dyt
+  - 🌐 其他地区 (Other) 03 - Dyt
+  - 🌐 其他地区 (Other) 04 - Dyt
+  - 🌐 其他地区 (Other) 05 - Dyt
 rules:
 - MATCH,PROXIES

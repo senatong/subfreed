@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇬 EG 01 - Dyt"
+        "🇪🇬 EG 01 - Dyt",
+        "🇪🇬 EG 02 - Dyt",
+        "🇪🇬 EG 03 - Dyt",
+        "🇪🇬 EG 04 - Dyt",
+        "🇪🇬 EG 05 - Dyt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇬 EG 01 - Dyt"
+        "🇪🇬 EG 01 - Dyt",
+        "🇪🇬 EG 02 - Dyt",
+        "🇪🇬 EG 03 - Dyt",
+        "🇪🇬 EG 04 - Dyt",
+        "🇪🇬 EG 05 - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },
