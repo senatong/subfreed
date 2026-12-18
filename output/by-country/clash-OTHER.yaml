@@ -6,74 +6,46 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - Dyt
   type: vless
-  server: cf.877774.xyz
+  server: 162.159.254.3
   port: 443
-  uuid: 4c6f143f-21df-3ac5-8ef0-385000000000
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: plain.d346dgss.workers.dev
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /sync
+    path: /tyxyws
     headers:
-      Host: plain.d346dgss.workers.dev
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - Dyt
   type: vless
-  server: 172.67.74.177
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 104.16.10.9
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: site.check-looks.space
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 03 - Dyt
   type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /??ed=2048#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path: /tyxyws
     headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 04 - Dyt
-  type: vless
-  server: 104.16.117.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 05 - Dyt
-  type: vless
-  server: 104.26.14.111
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -82,8 +54,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - Dyt
   - 🌐 其他地区 (Other) 02 - Dyt
   - 🌐 其他地区 (Other) 03 - Dyt
-  - 🌐 其他地区 (Other) 04 - Dyt
-  - 🌐 其他地区 (Other) 05 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -92,7 +62,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - Dyt
   - 🌐 其他地区 (Other) 02 - Dyt
   - 🌐 其他地区 (Other) 03 - Dyt
-  - 🌐 其他地区 (Other) 04 - Dyt
-  - 🌐 其他地区 (Other) 05 - Dyt
 rules:
 - MATCH,PROXIES

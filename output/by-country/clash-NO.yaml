@@ -48,6 +48,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇴 NO 05 - Dyt
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +68,7 @@ proxy-groups:
   - 🇳🇴 NO 02 - Dyt
   - 🇳🇴 NO 03 - Dyt
   - 🇳🇴 NO 04 - Dyt
+  - 🇳🇴 NO 05 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +78,6 @@ proxy-groups:
   - 🇳🇴 NO 02 - Dyt
   - 🇳🇴 NO 03 - Dyt
   - 🇳🇴 NO 04 - Dyt
+  - 🇳🇴 NO 05 - Dyt
 rules:
 - MATCH,PROXIES
