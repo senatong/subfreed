@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇵🇹 PT 01 - Dyt",
-        "🇵🇹 PT 02 - Dyt"
+        "🇵🇹 PT 02 - Dyt",
+        "🇵🇹 PT 03 - Dyt",
+        "🇵🇹 PT 04 - Dyt"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇹 PT 01 - Dyt",
-        "🇵🇹 PT 02 - Dyt"
+        "🇵🇹 PT 02 - Dyt",
+        "🇵🇹 PT 03 - Dyt",
+        "🇵🇹 PT 04 - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },

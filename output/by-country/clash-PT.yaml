@@ -21,6 +21,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: None
+- name: 🇵🇹 PT 03 - Dyt
+  type: vmess
+  server: 185.222.203.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇹 PT 04 - Dyt
+  type: vmess
+  server: 185.222.203.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
 proxy-groups:
 - name: PROXIES
@@ -29,6 +51,8 @@ proxy-groups:
   - AUTO
   - 🇵🇹 PT 01 - Dyt
   - 🇵🇹 PT 02 - Dyt
+  - 🇵🇹 PT 03 - Dyt
+  - 🇵🇹 PT 04 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +60,7 @@ proxy-groups:
   proxies:
   - 🇵🇹 PT 01 - Dyt
   - 🇵🇹 PT 02 - Dyt
+  - 🇵🇹 PT 03 - Dyt
+  - 🇵🇹 PT 04 - Dyt
 rules:
 - MATCH,PROXIES
