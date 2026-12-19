@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.15
+  servername: None
 - name: 🇧🇬 BG 02 - Dyt
   type: ss
   server: 82.22.99.9
@@ -24,7 +24,7 @@ proxies:
   udp: true
 - name: 🇧🇬 BG 03 - Dyt
   type: vmess
-  server: 82.22.99.6
+  server: 82.22.99.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.6
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
