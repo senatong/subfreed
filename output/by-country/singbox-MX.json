@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇽 MX 01 - Dyt"
+        "🇲🇽 MX 01 - Dyt",
+        "🇲🇽 MX 02 - Dyt",
+        "🇲🇽 MX 03 - Dyt",
+        "🇲🇽 MX 04 - Dyt",
+        "🇲🇽 MX 05 - Dyt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 MX 01 - Dyt"
+        "🇲🇽 MX 01 - Dyt",
+        "🇲🇽 MX 02 - Dyt",
+        "🇲🇽 MX 03 - Dyt",
+        "🇲🇽 MX 04 - Dyt",
+        "🇲🇽 MX 05 - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },

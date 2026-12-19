@@ -6,6 +6,42 @@ log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - Dyt
   type: vmess
+  server: 217.217.207.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.217.207.17
+- name: 🇿🇦 ZA 02 - Dyt
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇿🇦 ZA 03 - Dyt
+  type: vmess
+  server: 217.217.207.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.217.207.17
+- name: 🇿🇦 ZA 04 - Dyt
+  type: ss
+  server: 102.133.165.160
+  port: 16233
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  udp: true
+- name: 🇿🇦 ZA 05 - Dyt
+  type: vmess
   server: 217.217.207.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,19 +51,12 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇿🇦 ZA 02 - Dyt
+- name: 🇿🇦 ZA 06 - Dyt
   type: ss
-  server: 102.133.165.160
-  port: 16233
-  cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-  udp: true
-- name: 🇿🇦 ZA 03 - Dyt
-  type: ss
-  server: 102.37.156.224
+  server: 102.133.229.172
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
+  password: YY8xh7yRmHQmwqWf
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -37,6 +66,9 @@ proxy-groups:
   - 🇿🇦 ZA 01 - Dyt
   - 🇿🇦 ZA 02 - Dyt
   - 🇿🇦 ZA 03 - Dyt
+  - 🇿🇦 ZA 04 - Dyt
+  - 🇿🇦 ZA 05 - Dyt
+  - 🇿🇦 ZA 06 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +77,8 @@ proxy-groups:
   - 🇿🇦 ZA 01 - Dyt
   - 🇿🇦 ZA 02 - Dyt
   - 🇿🇦 ZA 03 - Dyt
+  - 🇿🇦 ZA 04 - Dyt
+  - 🇿🇦 ZA 05 - Dyt
+  - 🇿🇦 ZA 06 - Dyt
 rules:
 - MATCH,PROXIES
