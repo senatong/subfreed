@@ -5,39 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - Dyt
-  type: vmess
-  server: 158.173.198.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇱🇺 LU 02 - Dyt
-  type: vmess
-  server: 158.173.198.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇺 LU 03 - Dyt
-  type: vmess
-  server: 158.173.198.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.198.15
-- name: 🇱🇺 LU 04 - Dyt
   type: vmess
   server: 158.173.198.8
   port: 1270
@@ -48,7 +22,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇺 LU 05 - Dyt
+- name: 🇱🇺 LU 03 - Dyt
   type: vmess
   server: 158.173.198.6
   port: 11371
@@ -59,13 +33,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇱🇺 LU 06 - Dyt
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇱🇺 LU 04 - Dyt
+  type: vmess
+  server: 158.173.198.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,8 +53,6 @@ proxy-groups:
   - 🇱🇺 LU 02 - Dyt
   - 🇱🇺 LU 03 - Dyt
   - 🇱🇺 LU 04 - Dyt
-  - 🇱🇺 LU 05 - Dyt
-  - 🇱🇺 LU 06 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -86,7 +62,5 @@ proxy-groups:
   - 🇱🇺 LU 02 - Dyt
   - 🇱🇺 LU 03 - Dyt
   - 🇱🇺 LU 04 - Dyt
-  - 🇱🇺 LU 05 - Dyt
-  - 🇱🇺 LU 06 - Dyt
 rules:
 - MATCH,PROXIES

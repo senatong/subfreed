@@ -6,6 +6,76 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - Dyt
   type: vmess
+  server: 93.177.115.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 93.177.115.33
+- name: 🇪🇸 西班牙 (Spain) 02 - Dyt
+  type: ss
+  server: 151.247.78.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 03 - Dyt
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 04 - Dyt
+  type: vless
+  server: 212.189.119.153
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ohe34b.qevdul.ir
+- name: 🇪🇸 西班牙 (Spain) 05 - Dyt
+  type: vless
+  server: 78.232.2.237
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ohe34b.qevdul.ir
+- name: 🇪🇸 西班牙 (Spain) 06 - Dyt
+  type: vless
+  server: 78.232.32.197
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ohe34b.qevdul.ir
+- name: 🇪🇸 西班牙 (Spain) 07 - Dyt
+  type: ss
+  server: 80.174.120.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 08 - Dyt
+  type: vmess
+  server: 93.177.115.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇸 西班牙 (Spain) 09 - Dyt
+  type: vmess
   server: 151.247.78.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,48 +85,30 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.247.78.51
-- name: 🇪🇸 西班牙 (Spain) 02 - Dyt
+- name: 🇪🇸 西班牙 (Spain) 10 - Dyt
+  type: ss
+  server: 93.177.115.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 11 - Dyt
+  type: ss
+  server: 93.177.115.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 12 - Dyt
   type: ss
   server: 108.181.121.170
   port: 443
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 03 - Dyt
-  type: ss
-  server: 93.177.115.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 04 - Dyt
+- name: 🇪🇸 西班牙 (Spain) 13 - Dyt
   type: vmess
-  server: 151.247.78.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.78.24
-- name: 🇪🇸 西班牙 (Spain) 05 - Dyt
-  type: ss
-  server: 93.177.115.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 06 - Dyt
-  type: ss
-  server: 151.247.78.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 07 - Dyt
-  type: vmess
-  server: 151.247.78.60
+  server: 93.177.115.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -65,67 +117,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇸 西班牙 (Spain) 08 - Dyt
-  type: ss
-  server: 93.177.115.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 09 - Dyt
-  type: ss
-  server: 80.174.120.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 10 - Dyt
-  type: vmess
-  server: 93.177.115.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 93.177.115.60
-- name: 🇪🇸 西班牙 (Spain) 11 - Dyt
-  type: vmess
-  server: 93.177.115.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 93.177.115.24
-- name: 🇪🇸 西班牙 (Spain) 12 - Dyt
-  type: vmess
-  server: 93.177.115.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 93.177.115.96
-- name: 🇪🇸 西班牙 (Spain) 13 - Dyt
-  type: vmess
-  server: 93.177.115.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 93.177.115.60
 - name: 🇪🇸 西班牙 (Spain) 14 - Dyt
+  type: vless
+  server: 78.232.6.168
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ohe34b.qevdul.ir
+- name: 🇪🇸 西班牙 (Spain) 15 - Dyt
   type: vmess
-  server: 93.177.115.60
+  server: 93.177.115.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -133,8 +136,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 93.177.115.60
-- name: 🇪🇸 西班牙 (Spain) 15 - Dyt
+  servername: 93.177.115.33
+- name: 🇪🇸 西班牙 (Spain) 16 - Dyt
   type: vmess
   server: 93.177.115.42
   port: 11371
@@ -144,8 +147,33 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇪🇸 西班牙 (Spain) 16 - Dyt
+  servername: xmfhlpy.com
+- name: 🇪🇸 西班牙 (Spain) 17 - Dyt
+  type: vless
+  server: 212.189.119.151
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ohe34b.qevdul.ir
+- name: 🇪🇸 西班牙 (Spain) 18 - Dyt
+  type: vless
+  server: 78.232.4.205
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ohe34b.qevdul.ir
+- name: 🇪🇸 西班牙 (Spain) 19 - Dyt
+  type: ss
+  server: 93.177.115.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 20 - Dyt
   type: vmess
   server: 151.247.78.78
   port: 11371
@@ -156,9 +184,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇪🇸 西班牙 (Spain) 17 - Dyt
+- name: 🇪🇸 西班牙 (Spain) 21 - Dyt
   type: vmess
-  server: 93.177.115.96
+  server: 93.177.115.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -166,30 +194,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 93.177.115.96
-- name: 🇪🇸 西班牙 (Spain) 18 - Dyt
-  type: vmess
-  server: 151.247.78.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  servername: 93.177.115.33
+- name: 🇪🇸 西班牙 (Spain) 22 - Dyt
+  type: ss
+  server: 93.177.115.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.78.78
-- name: 🇪🇸 西班牙 (Spain) 19 - Dyt
-  type: vmess
-  server: 93.177.115.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 93.177.115.96
-- name: 🇪🇸 西班牙 (Spain) 20 - Dyt
+- name: 🇪🇸 西班牙 (Spain) 23 - Dyt
   type: vmess
   server: 151.247.78.24
   port: 11371
@@ -200,60 +213,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇸 西班牙 (Spain) 21 - Dyt
-  type: vmess
-  server: 93.177.115.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇪🇸 西班牙 (Spain) 22 - Dyt
-  type: vmess
-  server: 93.177.115.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇪🇸 西班牙 (Spain) 23 - Dyt
-  type: ss
-  server: 93.177.115.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇪🇸 西班牙 (Spain) 24 - Dyt
   type: ss
-  server: 93.177.115.90
+  server: 93.177.115.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 25 - Dyt
-  type: ss
-  server: 93.177.115.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 26 - Dyt
-  type: vmess
-  server: 93.177.115.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -283,8 +249,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 22 - Dyt
   - 🇪🇸 西班牙 (Spain) 23 - Dyt
   - 🇪🇸 西班牙 (Spain) 24 - Dyt
-  - 🇪🇸 西班牙 (Spain) 25 - Dyt
-  - 🇪🇸 西班牙 (Spain) 26 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -314,7 +278,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 22 - Dyt
   - 🇪🇸 西班牙 (Spain) 23 - Dyt
   - 🇪🇸 西班牙 (Spain) 24 - Dyt
-  - 🇪🇸 西班牙 (Spain) 25 - Dyt
-  - 🇪🇸 西班牙 (Spain) 26 - Dyt
 rules:
 - MATCH,PROXIES

@@ -21,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇲🇩 MD 03 - Dyt
   type: vmess
   server: 158.173.196.72
@@ -32,8 +32,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇲🇩 MD 04 - Dyt
+  type: vmess
+  server: 158.173.196.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇲🇩 MD 05 - Dyt
   type: ss
   server: 158.173.196.82
   port: 19999
@@ -49,6 +60,7 @@ proxy-groups:
   - 🇲🇩 MD 02 - Dyt
   - 🇲🇩 MD 03 - Dyt
   - 🇲🇩 MD 04 - Dyt
+  - 🇲🇩 MD 05 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +70,6 @@ proxy-groups:
   - 🇲🇩 MD 02 - Dyt
   - 🇲🇩 MD 03 - Dyt
   - 🇲🇩 MD 04 - Dyt
+  - 🇲🇩 MD 05 - Dyt
 rules:
 - MATCH,PROXIES

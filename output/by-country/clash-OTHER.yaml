@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - Dyt
   type: vless
-  server: 104.16.231.132
+  server: 104.16.230.132
   port: 443
   uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
   udp: true
@@ -32,20 +32,6 @@ proxies:
     path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: ws.holograms.media
-- name: 🌐 其他地区 (Other) 03 - Dyt
-  type: vless
-  server: 172.66.44.42
-  port: 443
-  uuid: d394eddd-cbc3-4576-8f75-b40bde92d08e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: guduz-tmvr.fggf2026.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/DEVCOP/b40bde92d08e/loc-0?ed=2048
-    headers:
-      Host: guduz-tmvr.fggf2026.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,7 +39,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - Dyt
   - 🌐 其他地区 (Other) 02 - Dyt
-  - 🌐 其他地区 (Other) 03 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +46,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - Dyt
   - 🌐 其他地区 (Other) 02 - Dyt
-  - 🌐 其他地区 (Other) 03 - Dyt
 rules:
 - MATCH,PROXIES
