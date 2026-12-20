@@ -6,16 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 KZ 01 - Dyt",
-        "🇰🇿 KZ 02 - Dyt"
+        "🇺🇸 美国 (United States) 01 (家宽) - Dyt",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Dyt",
+        "🇻🇳 VN 03 (家宽) - Dyt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 KZ 01 - Dyt",
-        "🇰🇿 KZ 02 - Dyt"
+        "🇺🇸 美国 (United States) 01 (家宽) - Dyt",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Dyt",
+        "🇻🇳 VN 03 (家宽) - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },

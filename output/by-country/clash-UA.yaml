@@ -6,28 +6,32 @@ log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - Dyt
   type: ss
-  server: 178.94.237.9
+  server: 178.93.231.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇦 UA 02 - Dyt
-  type: vless
-  server: 91.196.163.185
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  type: vmess
+  server: 185.164.175.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: uk1.connectsuite.org
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
+  servername: ''
 - name: 🇺🇦 UA 03 - Dyt
   type: ss
-  server: 178.93.231.18
+  server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 04 - Dyt
+  type: ss
+  server: 185.164.175.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -40,6 +44,7 @@ proxy-groups:
   - 🇺🇦 UA 01 - Dyt
   - 🇺🇦 UA 02 - Dyt
   - 🇺🇦 UA 03 - Dyt
+  - 🇺🇦 UA 04 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -48,5 +53,6 @@ proxy-groups:
   - 🇺🇦 UA 01 - Dyt
   - 🇺🇦 UA 02 - Dyt
   - 🇺🇦 UA 03 - Dyt
+  - 🇺🇦 UA 04 - Dyt
 rules:
 - MATCH,PROXIES
