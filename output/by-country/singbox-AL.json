@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - Dyt"
+        "🇦🇱 AL 01 - Dyt",
+        "🇦🇱 AL 02 - Dyt",
+        "🇦🇱 AL 03 - Dyt",
+        "🇦🇱 AL 04 - Dyt",
+        "🇦🇱 AL 05 - Dyt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - Dyt"
+        "🇦🇱 AL 01 - Dyt",
+        "🇦🇱 AL 02 - Dyt",
+        "🇦🇱 AL 03 - Dyt",
+        "🇦🇱 AL 04 - Dyt",
+        "🇦🇱 AL 05 - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },
