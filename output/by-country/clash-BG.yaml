@@ -5,24 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 BG 01 - Dyt
-  type: vless
-  server: 78.232.6.168
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+  type: ss
+  server: 82.22.99.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: e2wvh8.qevdul.ir
 - name: 🇧🇬 BG 02 - Dyt
-  type: vless
-  server: 78.232.4.117
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: e2wvh8.qevdul.ir
-- name: 🇧🇬 BG 03 - Dyt
   type: vmess
   server: 82.22.99.15
   port: 11371
@@ -33,34 +22,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇬 BG 04 - Dyt
-  type: ss
-  server: 82.22.99.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇬 BG 05 - Dyt
-  type: vless
-  server: 78.232.5.178
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: e2wvh8.qevdul.ir
-- name: 🇧🇬 BG 06 - Dyt
-  type: vmess
-  server: 82.22.99.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇬 BG 07 - Dyt
+- name: 🇧🇬 BG 03 - Dyt
   type: vmess
   server: 82.22.99.15
   port: 11371
@@ -71,6 +33,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.22.99.15
+- name: 🇧🇬 BG 04 - Dyt
+  type: vmess
+  server: 82.22.99.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.22.99.17
+- name: 🇧🇬 BG 05 - Dyt
+  type: vmess
+  server: 82.22.99.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.22.99.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,8 +65,6 @@ proxy-groups:
   - 🇧🇬 BG 03 - Dyt
   - 🇧🇬 BG 04 - Dyt
   - 🇧🇬 BG 05 - Dyt
-  - 🇧🇬 BG 06 - Dyt
-  - 🇧🇬 BG 07 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -93,7 +75,5 @@ proxy-groups:
   - 🇧🇬 BG 03 - Dyt
   - 🇧🇬 BG 04 - Dyt
   - 🇧🇬 BG 05 - Dyt
-  - 🇧🇬 BG 06 - Dyt
-  - 🇧🇬 BG 07 - Dyt
 rules:
 - MATCH,PROXIES
