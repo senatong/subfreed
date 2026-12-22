@@ -12,6 +12,28 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇲🇩 MD 02 - Dyt
+  type: vmess
+  server: 158.173.196.79
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇩 MD 03 - Dyt
+  type: vmess
+  server: 158.173.196.70
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇩 MD 04 - Dyt
   type: ss
   server: 158.173.196.82
   port: 19999
@@ -25,6 +47,8 @@ proxy-groups:
   - AUTO
   - 🇲🇩 MD 01 - Dyt
   - 🇲🇩 MD 02 - Dyt
+  - 🇲🇩 MD 03 - Dyt
+  - 🇲🇩 MD 04 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -32,5 +56,7 @@ proxy-groups:
   proxies:
   - 🇲🇩 MD 01 - Dyt
   - 🇲🇩 MD 02 - Dyt
+  - 🇲🇩 MD 03 - Dyt
+  - 🇲🇩 MD 04 - Dyt
 rules:
 - MATCH,PROXIES

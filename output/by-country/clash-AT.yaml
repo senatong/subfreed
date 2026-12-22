@@ -5,31 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - Dyt
-  type: ss
-  server: 154.47.19.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 02 - Dyt
-  type: vmess
-  server: 82.110.60.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 03 - Dyt
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 04 - Dyt
   type: vmess
   server: 82.110.60.69
   port: 11371
@@ -40,67 +15,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇦🇹 AT 05 - Dyt
+- name: 🇦🇹 AT 02 - Dyt
   type: vmess
-  server: 154.47.19.226
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 06 - Dyt
-  type: ss
-  server: 154.47.19.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 07 - Dyt
-  type: vmess
-  server: 82.110.60.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 08 - Dyt
-  type: ss
-  server: 154.47.19.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 09 - Dyt
-  type: vmess
-  server: 154.47.19.45
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 10 - Dyt
-  type: vmess
-  server: 82.110.60.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 11 - Dyt
-  type: vmess
-  server: 154.47.19.225
+  server: 82.110.60.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -108,33 +25,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 12 - Dyt
-  type: ss
-  server: 154.47.19.43
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 13 - Dyt
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇦🇹 AT 14 - Dyt
+  servername: ''
+- name: 🇦🇹 AT 03 - Dyt
   type: vmess
-  server: 82.110.60.89
-  port: 1270
+  server: 82.110.60.105
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 15 - Dyt
+  servername: 82.110.60.105
+- name: 🇦🇹 AT 04 - Dyt
   type: vmess
   server: 82.110.60.33
   port: 11371
@@ -145,14 +48,87 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇦🇹 AT 16 - Dyt
+- name: 🇦🇹 AT 05 - Dyt
+  type: vmess
+  server: 82.110.60.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 06 - Dyt
+  type: vmess
+  server: 82.110.60.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 07 - Dyt
+  type: vmess
+  server: 31.77.117.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 08 - Dyt
+  type: vmess
+  server: 31.77.117.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 31.77.117.17
+- name: 🇦🇹 AT 09 - Dyt
+  type: vmess
+  server: 82.110.60.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.60.89
+- name: 🇦🇹 AT 10 - Dyt
   type: ss
-  server: 31.77.117.9
+  server: 154.47.19.43
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇹 AT 17 - Dyt
+- name: 🇦🇹 AT 11 - Dyt
+  type: ss
+  server: 154.47.19.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 12 - Dyt
+  type: vmess
+  server: 82.110.60.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 13 - Dyt
   type: vmess
   server: 95.177.87.46
   port: 1270
@@ -163,10 +139,89 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇦🇹 AT 14 - Dyt
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 15 - Dyt
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 16 - Dyt
+  type: vmess
+  server: 82.110.60.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 17 - Dyt
+  type: vmess
+  server: 31.77.117.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇦🇹 AT 18 - Dyt
   type: vmess
-  server: 82.110.60.8
+  server: 82.110.60.89
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.60.89
+- name: 🇦🇹 AT 19 - Dyt
+  type: ss
+  server: 154.47.19.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 20 - Dyt
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 21 - Dyt
+  type: ss
+  server: 31.77.117.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 22 - Dyt
+  type: ss
+  server: 154.47.19.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 23 - Dyt
+  type: vmess
+  server: 154.47.19.226
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -197,6 +252,11 @@ proxy-groups:
   - 🇦🇹 AT 16 - Dyt
   - 🇦🇹 AT 17 - Dyt
   - 🇦🇹 AT 18 - Dyt
+  - 🇦🇹 AT 19 - Dyt
+  - 🇦🇹 AT 20 - Dyt
+  - 🇦🇹 AT 21 - Dyt
+  - 🇦🇹 AT 22 - Dyt
+  - 🇦🇹 AT 23 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -220,5 +280,10 @@ proxy-groups:
   - 🇦🇹 AT 16 - Dyt
   - 🇦🇹 AT 17 - Dyt
   - 🇦🇹 AT 18 - Dyt
+  - 🇦🇹 AT 19 - Dyt
+  - 🇦🇹 AT 20 - Dyt
+  - 🇦🇹 AT 21 - Dyt
+  - 🇦🇹 AT 22 - Dyt
+  - 🇦🇹 AT 23 - Dyt
 rules:
 - MATCH,PROXIES
