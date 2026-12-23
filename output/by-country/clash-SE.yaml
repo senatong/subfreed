@@ -5,6 +5,72 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - Dyt
+  type: vmess
+  server: 151.247.88.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 02 - Dyt
+  type: vmess
+  server: 151.247.88.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 03 - Dyt
+  type: vmess
+  server: 62.93.166.148
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 04 - Dyt
+  type: vmess
+  server: 45.159.13.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 05 - Dyt
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 06 - Dyt
+  type: vmess
+  server: 151.247.88.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 07 - Dyt
   type: vless
   server: 104.21.84.217
   port: 443
@@ -18,14 +84,39 @@ proxies:
     path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: ws.holograms.media
-- name: 🇸🇪 SE 02 - Dyt
+- name: 🇸🇪 SE 08 - Dyt
   type: ss
-  server: 45.159.13.9
+  server: 151.247.88.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 03 - Dyt
+- name: 🇸🇪 SE 09 - Dyt
+  type: vmess
+  server: 151.247.88.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 10 - Dyt
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 11 - Dyt
+  type: ss
+  server: 45.159.13.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 12 - Dyt
   type: vmess
   server: 62.93.166.180
   port: 11371
@@ -36,35 +127,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 04 - Dyt
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-- name: 🇸🇪 SE 05 - Dyt
-  type: ss
-  server: 151.247.88.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 06 - Dyt
-  type: ss
-  server: 151.247.88.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 07 - Dyt
+- name: 🇸🇪 SE 13 - Dyt
   type: vmess
-  server: 62.93.166.174
+  server: 151.247.88.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -73,16 +138,114 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 08 - Dyt
+- name: 🇸🇪 SE 14 - Dyt
+  type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 15 - Dyt
   type: ss
-  server: 138.199.55.243
+  server: 45.159.13.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 09 - Dyt
+- name: 🇸🇪 SE 16 - Dyt
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 17 - Dyt
+  type: vmess
+  server: 151.247.88.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 18 - Dyt
+  type: vmess
+  server: 45.159.13.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.159.13.15
+- name: 🇸🇪 SE 19 - Dyt
   type: ss
   server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 20 - Dyt
+  type: vmess
+  server: 45.159.13.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.159.13.15
+- name: 🇸🇪 SE 21 - Dyt
+  type: vless
+  server: 104.21.84.217
+  port: 443
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ws.holograms.media
+  network: ws
+  ws-opts:
+    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: ws.holograms.media
+- name: 🇸🇪 SE 22 - Dyt
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 23 - Dyt
+  type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 24 - Dyt
+  type: ss
+  server: 138.199.55.243
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -101,6 +264,21 @@ proxy-groups:
   - 🇸🇪 SE 07 - Dyt
   - 🇸🇪 SE 08 - Dyt
   - 🇸🇪 SE 09 - Dyt
+  - 🇸🇪 SE 10 - Dyt
+  - 🇸🇪 SE 11 - Dyt
+  - 🇸🇪 SE 12 - Dyt
+  - 🇸🇪 SE 13 - Dyt
+  - 🇸🇪 SE 14 - Dyt
+  - 🇸🇪 SE 15 - Dyt
+  - 🇸🇪 SE 16 - Dyt
+  - 🇸🇪 SE 17 - Dyt
+  - 🇸🇪 SE 18 - Dyt
+  - 🇸🇪 SE 19 - Dyt
+  - 🇸🇪 SE 20 - Dyt
+  - 🇸🇪 SE 21 - Dyt
+  - 🇸🇪 SE 22 - Dyt
+  - 🇸🇪 SE 23 - Dyt
+  - 🇸🇪 SE 24 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -115,5 +293,20 @@ proxy-groups:
   - 🇸🇪 SE 07 - Dyt
   - 🇸🇪 SE 08 - Dyt
   - 🇸🇪 SE 09 - Dyt
+  - 🇸🇪 SE 10 - Dyt
+  - 🇸🇪 SE 11 - Dyt
+  - 🇸🇪 SE 12 - Dyt
+  - 🇸🇪 SE 13 - Dyt
+  - 🇸🇪 SE 14 - Dyt
+  - 🇸🇪 SE 15 - Dyt
+  - 🇸🇪 SE 16 - Dyt
+  - 🇸🇪 SE 17 - Dyt
+  - 🇸🇪 SE 18 - Dyt
+  - 🇸🇪 SE 19 - Dyt
+  - 🇸🇪 SE 20 - Dyt
+  - 🇸🇪 SE 21 - Dyt
+  - 🇸🇪 SE 22 - Dyt
+  - 🇸🇪 SE 23 - Dyt
+  - 🇸🇪 SE 24 - Dyt
 rules:
 - MATCH,PROXIES

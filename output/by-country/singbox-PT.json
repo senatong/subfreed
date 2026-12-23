@@ -6,14 +6,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇹 PT 01 - Dyt"
+        "🇵🇹 PT 01 - Dyt",
+        "🇵🇹 PT 02 - Dyt",
+        "🇵🇹 PT 03 - Dyt",
+        "🇵🇹 PT 04 - Dyt",
+        "🇵🇹 PT 05 - Dyt",
+        "🇵🇹 PT 06 - Dyt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇹 PT 01 - Dyt"
+        "🇵🇹 PT 01 - Dyt",
+        "🇵🇹 PT 02 - Dyt",
+        "🇵🇹 PT 03 - Dyt",
+        "🇵🇹 PT 04 - Dyt",
+        "🇵🇹 PT 05 - Dyt",
+        "🇵🇹 PT 06 - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },

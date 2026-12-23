@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇸 IS 01 - Dyt
-  type: ss
-  server: 158.173.199.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇸 IS 02 - Dyt
   type: vmess
   server: 158.173.199.15
   port: 11371
@@ -22,9 +15,34 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇸 IS 03 - Dyt
+- name: 🇮🇸 IS 02 - Dyt
   type: ss
   server: 45.133.192.254
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇸 IS 03 - Dyt
+  type: ss
+  server: 158.173.199.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇸 IS 04 - Dyt
+  type: vmess
+  server: 158.173.199.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇸 IS 05 - Dyt
+  type: ss
+  server: 158.173.199.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -37,6 +55,8 @@ proxy-groups:
   - 🇮🇸 IS 01 - Dyt
   - 🇮🇸 IS 02 - Dyt
   - 🇮🇸 IS 03 - Dyt
+  - 🇮🇸 IS 04 - Dyt
+  - 🇮🇸 IS 05 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +65,7 @@ proxy-groups:
   - 🇮🇸 IS 01 - Dyt
   - 🇮🇸 IS 02 - Dyt
   - 🇮🇸 IS 03 - Dyt
+  - 🇮🇸 IS 04 - Dyt
+  - 🇮🇸 IS 05 - Dyt
 rules:
 - MATCH,PROXIES

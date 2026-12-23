@@ -5,6 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇭 KH 01 - Dyt
+  type: vmess
+  server: 164.37.216.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 164.37.216.17
+- name: 🇰🇭 KH 02 - Dyt
+  type: vmess
+  server: 164.37.216.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 164.37.216.17
+- name: 🇰🇭 KH 03 - Dyt
   type: ss
   server: 164.37.216.9
   port: 19999
@@ -17,11 +39,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇰🇭 KH 01 - Dyt
+  - 🇰🇭 KH 02 - Dyt
+  - 🇰🇭 KH 03 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇰🇭 KH 01 - Dyt
+  - 🇰🇭 KH 02 - Dyt
+  - 🇰🇭 KH 03 - Dyt
 rules:
 - MATCH,PROXIES
