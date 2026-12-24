@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - Dyt
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -16,20 +16,22 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 02 - Dyt
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /ggf
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 TH 03 - Dyt
   type: vmess
-  server: 82.110.49.15
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -47,8 +49,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.110.49.17
 - name: 🇹🇭 TH 05 - Dyt
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /hag
+    headers:
+      Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 TH 06 - Dyt
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -59,23 +74,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 06 - Dyt
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
 - name: 🇹🇭 TH 07 - Dyt
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -93,7 +95,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 09 - Dyt
   type: vmess
   server: 82.110.49.17
@@ -107,15 +109,15 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇹🇭 TH 10 - Dyt
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇭 TH 11 - Dyt
   type: vmess
   server: 82.110.49.15
@@ -129,8 +131,8 @@ proxies:
   servername: ''
 - name: 🇹🇭 TH 12 - Dyt
   type: vmess
-  server: 82.110.49.15
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -139,32 +141,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 13 - Dyt
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 TH 14 - Dyt
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 TH 15 - Dyt
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -175,6 +151,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇹🇭 TH 14 - Dyt
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -194,7 +181,6 @@ proxy-groups:
   - 🇹🇭 TH 12 - Dyt
   - 🇹🇭 TH 13 - Dyt
   - 🇹🇭 TH 14 - Dyt
-  - 🇹🇭 TH 15 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -214,6 +200,5 @@ proxy-groups:
   - 🇹🇭 TH 12 - Dyt
   - 🇹🇭 TH 13 - Dyt
   - 🇹🇭 TH 14 - Dyt
-  - 🇹🇭 TH 15 - Dyt
 rules:
 - MATCH,PROXIES

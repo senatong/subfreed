@@ -6,79 +6,42 @@ log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01 - Dyt
   type: ss
-  server: 202.50.253.63
+  server: 81.22.36.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 02 - Dyt
-  type: vmess
-  server: 81.22.36.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 03 - Dyt
-  type: vmess
-  server: 81.22.36.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 04 - Dyt
-  type: vmess
-  server: 185.164.175.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.153
-- name: 🇮🇹 意大利 (Italy) 05 - Dyt
-  type: vmess
-  server: 185.164.175.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.114
-- name: 🇮🇹 意大利 (Italy) 06 - Dyt
   type: ss
   server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 07 - Dyt
+- name: 🇮🇹 意大利 (Italy) 03 - Dyt
   type: ss
-  server: 202.50.253.137
+  server: 202.50.253.119
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 08 - Dyt
+- name: 🇮🇹 意大利 (Italy) 04 - Dyt
   type: ss
   server: 57.131.27.21
   port: 8388
   cipher: aes-256-gcm
   password: itzvpn@321
   udp: true
-- name: 🇮🇹 意大利 (Italy) 09 - Dyt
+- name: 🇮🇹 意大利 (Italy) 05 - Dyt
+  type: ss
+  server: 202.50.253.45
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 06 - Dyt
   type: vmess
-  server: 185.164.175.89
+  server: 185.164.175.62
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -86,21 +49,43 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 07 - Dyt
+  type: vmess
+  server: 185.164.175.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.144
+- name: 🇮🇹 意大利 (Italy) 08 - Dyt
+  type: vmess
+  server: 202.50.253.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: None
+- name: 🇮🇹 意大利 (Italy) 09 - Dyt
+  type: vmess
+  server: 81.22.36.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇹 意大利 (Italy) 10 - Dyt
   type: vmess
-  server: 81.22.36.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 11 - Dyt
-  type: vmess
-  server: 185.164.175.133
+  server: 185.164.175.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -109,68 +94,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇹 意大利 (Italy) 12 - Dyt
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 13 - Dyt
-  type: vmess
-  server: 185.164.175.133
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.133
-- name: 🇮🇹 意大利 (Italy) 14 - Dyt
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 15 - Dyt
-  type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 16 - Dyt
-  type: vmess
-  server: 202.50.253.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 17 - Dyt
-  type: vmess
-  server: 185.164.175.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.114
-- name: 🇮🇹 意大利 (Italy) 18 - Dyt
-  type: ss
-  server: 202.50.253.101
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 19 - Dyt
+- name: 🇮🇹 意大利 (Italy) 11 - Dyt
   type: vmess
   server: 185.164.175.26
   port: 1270
@@ -181,35 +105,72 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇹 意大利 (Italy) 20 - Dyt
+- name: 🇮🇹 意大利 (Italy) 12 - Dyt
   type: ss
-  server: 202.50.253.9
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 21 - Dyt
-  type: ss
-  server: 202.50.253.119
+  server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 22 - Dyt
+- name: 🇮🇹 意大利 (Italy) 13 - Dyt
+  type: vmess
+  server: 185.164.175.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.42
+- name: 🇮🇹 意大利 (Italy) 14 - Dyt
   type: ss
   server: 202.50.253.54
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 23 - Dyt
+- name: 🇮🇹 意大利 (Italy) 15 - Dyt
+  type: vmess
+  server: 185.164.175.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.26
+- name: 🇮🇹 意大利 (Italy) 16 - Dyt
   type: ss
-  server: 202.50.253.27
-  port: 2999
+  server: 202.50.253.63
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 24 - Dyt
+- name: 🇮🇹 意大利 (Italy) 17 - Dyt
+  type: vmess
+  server: 185.164.175.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 18 - Dyt
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.69
+- name: 🇮🇹 意大利 (Italy) 19 - Dyt
   type: vmess
   server: leviko-it7543.shopingggg.ir
   port: 1270
@@ -220,16 +181,63 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇹 意大利 (Italy) 20 - Dyt
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.69
+- name: 🇮🇹 意大利 (Italy) 21 - Dyt
+  type: vmess
+  server: 185.164.175.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.153
+- name: 🇮🇹 意大利 (Italy) 22 - Dyt
+  type: ss
+  server: 202.50.253.101
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 23 - Dyt
+  type: ss
+  server: 202.50.253.18
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 24 - Dyt
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇹 意大利 (Italy) 25 - Dyt
   type: ss
-  server: 202.50.253.38
+  server: 185.164.175.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 26 - Dyt
   type: vmess
-  server: 202.50.253.15
+  server: 202.50.253.123
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -239,8 +247,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇹 意大利 (Italy) 27 - Dyt
+  type: ss
+  server: 202.50.253.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 28 - Dyt
   type: vmess
-  server: 185.164.175.114
+  server: 185.164.175.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -248,18 +263,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 185.164.175.114
-- name: 🇮🇹 意大利 (Italy) 28 - Dyt
-  type: vmess
-  server: 81.22.36.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: 185.164.175.6
 - name: 🇮🇹 意大利 (Italy) 29 - Dyt
   type: vmess
   server: 185.164.175.78
@@ -272,73 +276,37 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇹 意大利 (Italy) 30 - Dyt
-  type: vmess
-  server: 185.164.175.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 202.50.253.27
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇮🇹 意大利 (Italy) 31 - Dyt
   type: vmess
-  server: leviko-it7543.shopingggg.ir
-  port: 1270
+  server: 185.164.175.69
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 185.164.175.69
 - name: 🇮🇹 意大利 (Italy) 32 - Dyt
-  type: ss
-  server: 202.50.253.144
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 202.50.253.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.15
 - name: 🇮🇹 意大利 (Italy) 33 - Dyt
-  type: ss
-  server: 81.22.36.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 34 - Dyt
-  type: ss
-  server: 202.50.253.18
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 35 - Dyt
   type: vmess
-  server: 202.50.253.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 202.50.253.141
-- name: 🇮🇹 意大利 (Italy) 36 - Dyt
-  type: vmess
-  server: 202.50.253.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 37 - Dyt
-  type: vmess
-  server: 202.50.253.132
+  server: 202.50.253.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -347,21 +315,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇹 意大利 (Italy) 38 - Dyt
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 34 - Dyt
+  type: vmess
+  server: 185.164.175.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇮🇹 意大利 (Italy) 39 - Dyt
-  type: ss
-  server: 202.50.253.45
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 40 - Dyt
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.51
+- name: 🇮🇹 意大利 (Italy) 35 - Dyt
   type: vmess
   server: 185.164.175.62
   port: 1270
@@ -371,8 +336,70 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 185.164.175.62
+- name: 🇮🇹 意大利 (Italy) 36 - Dyt
+  type: vmess
+  server: 202.50.253.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 37 - Dyt
+  type: vmess
+  server: 185.164.175.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 38 - Dyt
+  type: vmess
+  server: 149.22.91.238
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
+- name: 🇮🇹 意大利 (Italy) 39 - Dyt
+  type: vmess
+  server: 185.164.175.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.114
+- name: 🇮🇹 意大利 (Italy) 40 - Dyt
+  type: ss
+  server: 202.50.253.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇹 意大利 (Italy) 41 - Dyt
+  type: vmess
+  server: 185.164.175.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.89
+- name: 🇮🇹 意大利 (Italy) 42 - Dyt
   type: vmess
   server: 81.22.36.8
   port: 1270
@@ -383,27 +410,115 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇹 意大利 (Italy) 42 - Dyt
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇮🇹 意大利 (Italy) 43 - Dyt
   type: ss
-  server: 202.50.253.128
-  port: 19999
+  server: 202.50.253.9
+  port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 44 - Dyt
+  type: vmess
+  server: 81.22.36.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 45 - Dyt
+  type: vmess
+  server: 202.50.253.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.42
+- name: 🇮🇹 意大利 (Italy) 46 - Dyt
   type: ss
   server: 202.50.253.36
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇮🇹 意大利 (Italy) 47 - Dyt
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.69
+- name: 🇮🇹 意大利 (Italy) 48 - Dyt
+  type: vmess
+  server: 202.50.253.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.6
+- name: 🇮🇹 意大利 (Italy) 49 - Dyt
+  type: vmess
+  server: 185.164.175.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 50 - Dyt
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 51 - Dyt
+  type: vmess
+  server: 185.164.175.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.33
+- name: 🇮🇹 意大利 (Italy) 52 - Dyt
+  type: vmess
+  server: 185.164.175.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 53 - Dyt
+  type: vmess
+  server: leviko-it7543.shopingggg.ir
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -453,6 +568,15 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 42 - Dyt
   - 🇮🇹 意大利 (Italy) 43 - Dyt
   - 🇮🇹 意大利 (Italy) 44 - Dyt
+  - 🇮🇹 意大利 (Italy) 45 - Dyt
+  - 🇮🇹 意大利 (Italy) 46 - Dyt
+  - 🇮🇹 意大利 (Italy) 47 - Dyt
+  - 🇮🇹 意大利 (Italy) 48 - Dyt
+  - 🇮🇹 意大利 (Italy) 49 - Dyt
+  - 🇮🇹 意大利 (Italy) 50 - Dyt
+  - 🇮🇹 意大利 (Italy) 51 - Dyt
+  - 🇮🇹 意大利 (Italy) 52 - Dyt
+  - 🇮🇹 意大利 (Italy) 53 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -502,5 +626,14 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 42 - Dyt
   - 🇮🇹 意大利 (Italy) 43 - Dyt
   - 🇮🇹 意大利 (Italy) 44 - Dyt
+  - 🇮🇹 意大利 (Italy) 45 - Dyt
+  - 🇮🇹 意大利 (Italy) 46 - Dyt
+  - 🇮🇹 意大利 (Italy) 47 - Dyt
+  - 🇮🇹 意大利 (Italy) 48 - Dyt
+  - 🇮🇹 意大利 (Italy) 49 - Dyt
+  - 🇮🇹 意大利 (Italy) 50 - Dyt
+  - 🇮🇹 意大利 (Italy) 51 - Dyt
+  - 🇮🇹 意大利 (Italy) 52 - Dyt
+  - 🇮🇹 意大利 (Italy) 53 - Dyt
 rules:
 - MATCH,PROXIES

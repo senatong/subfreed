@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇪 PE 01 - Dyt"
+        "🇵🇪 PE 01 - Dyt",
+        "🇵🇪 PE 02 - Dyt",
+        "🇵🇪 PE 03 - Dyt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇪 PE 01 - Dyt"
+        "🇵🇪 PE 01 - Dyt",
+        "🇵🇪 PE 02 - Dyt",
+        "🇵🇪 PE 03 - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },
