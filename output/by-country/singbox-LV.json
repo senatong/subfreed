@@ -6,26 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 LV 01 - Dyt",
-        "🇱🇻 LV 02 - Dyt",
-        "🇱🇻 LV 03 - Dyt",
-        "🇱🇻 LV 04 - Dyt",
-        "🇱🇻 LV 05 - Dyt",
-        "🇱🇻 LV 06 - Dyt",
-        "🇱🇻 LV 07 - Dyt"
+        "🇱🇻 LV 01 - Dyt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 LV 01 - Dyt",
-        "🇱🇻 LV 02 - Dyt",
-        "🇱🇻 LV 03 - Dyt",
-        "🇱🇻 LV 04 - Dyt",
-        "🇱🇻 LV 05 - Dyt",
-        "🇱🇻 LV 06 - Dyt",
-        "🇱🇻 LV 07 - Dyt"
+        "🇱🇻 LV 01 - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },
