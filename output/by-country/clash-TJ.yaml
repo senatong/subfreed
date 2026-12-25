@@ -14,10 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇹🇯 TJ 02 - Dyt
   type: vmess
-  server: 186.241.190.15
+  server: 186.241.190.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇹🇯 TJ 03 - Dyt
   type: vmess
-  server: 186.241.190.6
+  server: 186.241.190.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
