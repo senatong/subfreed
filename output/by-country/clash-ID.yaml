@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - Dyt
   type: vless
-  server: 104.18.40.199
+  server: icook.hk
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -39,7 +39,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇮🇩 ID 04 - Dyt
   type: ss
   server: 87.229.48.9
@@ -60,28 +60,6 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 06 - Dyt
   type: vmess
-  server: 87.229.48.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 07 - Dyt
-  type: vmess
-  server: 87.229.48.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 08 - Dyt
-  type: vmess
   server: 87.229.48.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -91,9 +69,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇩 ID 09 - Dyt
+- name: 🇮🇩 ID 07 - Dyt
   type: vmess
   server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 08 - Dyt
+  type: vmess
+  server: 87.229.48.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 09 - Dyt
+  type: vmess
+  server: 87.229.48.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -104,6 +104,39 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 10 - Dyt
   type: vmess
+  server: 87.229.48.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 11 - Dyt
+  type: vmess
+  server: 87.229.48.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 12 - Dyt
+  type: vmess
+  server: 87.229.48.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.229.48.17
+- name: 🇮🇩 ID 13 - Dyt
+  type: vmess
   server: 87.229.48.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -113,10 +146,109 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇩 ID 11 - Dyt
+- name: 🇮🇩 ID 14 - Dyt
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇩 ID 15 - Dyt
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 16 - Dyt
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇩 ID 17 - Dyt
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 18 - Dyt
   type: vmess
   server: 87.229.48.17
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.229.48.17
+- name: 🇮🇩 ID 19 - Dyt
+  type: vmess
+  server: 87.229.48.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 20 - Dyt
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇩 ID 21 - Dyt
+  type: vmess
+  server: 87.229.48.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 22 - Dyt
+  type: vmess
+  server: 87.229.48.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 23 - Dyt
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -140,6 +272,18 @@ proxy-groups:
   - 🇮🇩 ID 09 - Dyt
   - 🇮🇩 ID 10 - Dyt
   - 🇮🇩 ID 11 - Dyt
+  - 🇮🇩 ID 12 - Dyt
+  - 🇮🇩 ID 13 - Dyt
+  - 🇮🇩 ID 14 - Dyt
+  - 🇮🇩 ID 15 - Dyt
+  - 🇮🇩 ID 16 - Dyt
+  - 🇮🇩 ID 17 - Dyt
+  - 🇮🇩 ID 18 - Dyt
+  - 🇮🇩 ID 19 - Dyt
+  - 🇮🇩 ID 20 - Dyt
+  - 🇮🇩 ID 21 - Dyt
+  - 🇮🇩 ID 22 - Dyt
+  - 🇮🇩 ID 23 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -156,5 +300,17 @@ proxy-groups:
   - 🇮🇩 ID 09 - Dyt
   - 🇮🇩 ID 10 - Dyt
   - 🇮🇩 ID 11 - Dyt
+  - 🇮🇩 ID 12 - Dyt
+  - 🇮🇩 ID 13 - Dyt
+  - 🇮🇩 ID 14 - Dyt
+  - 🇮🇩 ID 15 - Dyt
+  - 🇮🇩 ID 16 - Dyt
+  - 🇮🇩 ID 17 - Dyt
+  - 🇮🇩 ID 18 - Dyt
+  - 🇮🇩 ID 19 - Dyt
+  - 🇮🇩 ID 20 - Dyt
+  - 🇮🇩 ID 21 - Dyt
+  - 🇮🇩 ID 22 - Dyt
+  - 🇮🇩 ID 23 - Dyt
 rules:
 - MATCH,PROXIES
