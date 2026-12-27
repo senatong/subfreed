@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - Dyt
   type: vmess
-  server: 95.134.118.15
+  server: 158.173.246.98
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 02 - Dyt
   type: vmess
-  server: 95.134.118.15
+  server: 158.173.246.98
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -27,23 +27,31 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 03 - Dyt
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇱🇰 LK 04 - Dyt
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 95.134.118.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇱🇰 LK 05 - Dyt
   type: vmess
-  server: 95.134.118.6
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -53,7 +61,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 06 - Dyt
   type: vmess
-  server: 95.134.118.15
+  server: 158.173.246.98
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -64,8 +72,8 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 07 - Dyt
   type: vmess
-  server: 95.134.118.6
-  port: 11371
+  server: 95.134.118.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -83,10 +91,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 09 - Dyt
   type: vmess
-  server: 158.173.246.98
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -97,8 +105,8 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 10 - Dyt
   type: vmess
-  server: 95.134.118.17
-  port: 1270
+  server: 95.134.118.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -108,7 +116,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 11 - Dyt
   type: vmess
-  server: 95.134.118.15
+  server: 95.134.118.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -116,10 +124,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇰 LK 12 - Dyt
   type: vmess
-  server: 95.134.118.17
+  server: 95.134.118.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -127,7 +135,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 13 - Dyt
   type: vmess
   server: 95.134.118.6
@@ -141,18 +149,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 14 - Dyt
   type: vmess
-  server: 95.134.118.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 15 - Dyt
-  type: vmess
-  server: 158.173.246.98
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -160,8 +157,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 16 - Dyt
+  servername: xmfhlpy.com
+- name: 🇱🇰 LK 15 - Dyt
   type: vmess
   server: 95.134.118.15
   port: 11371
@@ -172,7 +169,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇰 LK 17 - Dyt
+- name: 🇱🇰 LK 16 - Dyt
   type: vmess
   server: 95.134.118.8
   port: 1270
@@ -182,7 +179,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇱🇰 LK 17 - Dyt
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇰 LK 18 - Dyt
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 19 - Dyt
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -205,6 +227,8 @@ proxy-groups:
   - 🇱🇰 LK 15 - Dyt
   - 🇱🇰 LK 16 - Dyt
   - 🇱🇰 LK 17 - Dyt
+  - 🇱🇰 LK 18 - Dyt
+  - 🇱🇰 LK 19 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -227,5 +251,7 @@ proxy-groups:
   - 🇱🇰 LK 15 - Dyt
   - 🇱🇰 LK 16 - Dyt
   - 🇱🇰 LK 17 - Dyt
+  - 🇱🇰 LK 18 - Dyt
+  - 🇱🇰 LK 19 - Dyt
 rules:
 - MATCH,PROXIES
