@@ -7,7 +7,8 @@
       "outbounds": [
         "auto",
         "🇲🇽 MX 01 - Dyt",
-        "🇲🇽 MX 02 - Dyt"
+        "🇲🇽 MX 02 - Dyt",
+        "🇲🇽 MX 03 - Dyt"
       ]
     },
     {
@@ -15,7 +16,8 @@
       "tag": "auto",
       "outbounds": [
         "🇲🇽 MX 01 - Dyt",
-        "🇲🇽 MX 02 - Dyt"
+        "🇲🇽 MX 02 - Dyt",
+        "🇲🇽 MX 03 - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },
