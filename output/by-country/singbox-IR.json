@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇮🇷 IR 01 - Dyt",
+        "🇮🇷 IR 02 - Dyt",
+        "🇮🇷 IR 03 - Dyt",
+        "🇮🇷 IR 04 - Dyt",
+        "🇮🇷 IR 05 - Dyt"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇮🇷 IR 01 - Dyt",
+        "🇮🇷 IR 02 - Dyt",
+        "🇮🇷 IR 03 - Dyt",
+        "🇮🇷 IR 04 - Dyt",
+        "🇮🇷 IR 05 - Dyt"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

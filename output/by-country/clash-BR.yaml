@@ -5,6 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - Dyt
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 02 - Dyt
+  type: vmess
+  server: 151.245.115.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇷 BR 03 - Dyt
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇷 BR 04 - Dyt
   type: vmess
   server: 151.244.213.42
   port: 11371
@@ -15,39 +44,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 02 - Dyt
-  type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.33
-- name: 🇧🇷 BR 03 - Dyt
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 04 - Dyt
-  type: vmess
-  server: 151.244.213.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.17
 - name: 🇧🇷 BR 05 - Dyt
   type: vmess
-  server: 151.244.213.44
-  port: 1270
+  server: 151.244.213.51
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -57,8 +57,8 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 06 - Dyt
   type: vmess
-  server: 151.245.115.8
-  port: 1270
+  server: 151.244.213.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -76,18 +76,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 151.244.213.17
 - name: 🇧🇷 BR 08 - Dyt
   type: ss
-  server: 151.244.213.36
+  server: 151.244.213.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 09 - Dyt
   type: vmess
-  server: 151.244.213.51
-  port: 11371
+  server: 151.244.213.62
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -96,12 +96,16 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇧🇷 BR 10 - Dyt
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.244.213.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇧🇷 BR 11 - Dyt
   type: vmess
   server: 151.244.213.60
@@ -115,8 +119,8 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 12 - Dyt
   type: vmess
-  server: 151.244.213.24
-  port: 11371
+  server: 151.244.213.44
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -126,52 +130,26 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 13 - Dyt
   type: ss
-  server: 151.244.213.45
+  server: 151.244.213.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 14 - Dyt
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇷 BR 15 - Dyt
-  type: vmess
-  server: 151.244.213.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇷 BR 16 - Dyt
-  type: vmess
-  server: 103.88.232.55
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 17 - Dyt
   type: ss
-  server: 103.14.27.29
+  server: 151.244.213.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 18 - Dyt
+- name: 🇧🇷 BR 15 - Dyt
+  type: ss
+  server: 103.14.27.239
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 16 - Dyt
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -182,13 +160,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 19 - Dyt
-  type: ss
-  server: 103.14.27.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 BR 17 - Dyt
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -211,8 +193,6 @@ proxy-groups:
   - 🇧🇷 BR 15 - Dyt
   - 🇧🇷 BR 16 - Dyt
   - 🇧🇷 BR 17 - Dyt
-  - 🇧🇷 BR 18 - Dyt
-  - 🇧🇷 BR 19 - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -235,7 +215,5 @@ proxy-groups:
   - 🇧🇷 BR 15 - Dyt
   - 🇧🇷 BR 16 - Dyt
   - 🇧🇷 BR 17 - Dyt
-  - 🇧🇷 BR 18 - Dyt
-  - 🇧🇷 BR 19 - Dyt
 rules:
 - MATCH,PROXIES

@@ -20,7 +20,7 @@ proxies:
   udp: true
 - name: 🇮🇱 IL 03 - Dyt
   type: vmess
-  server: 79.176.255.6
+  server: 79.176.255.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,10 +39,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 79.176.255.15
 - name: 🇮🇱 IL 05 - Dyt
   type: vmess
-  server: 79.176.255.15
+  server: 79.176.255.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 79.176.255.15
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
