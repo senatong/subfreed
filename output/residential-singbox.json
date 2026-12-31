@@ -6,22 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - Dyt",
-        "🇯🇵 日本 (Japan) 02 (家宽) - Dyt",
-        "🇺🇸 美国 (United States) 03 (家宽) - Dyt",
-        "🇱🇺 LU 04 (家宽) - Dyt",
-        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Dyt"
+        "🇫🇷 法国 (France) 01 (家宽) - Dyt",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Dyt",
+        "🇱🇺 LU 03 (家宽) - Dyt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - Dyt",
-        "🇯🇵 日本 (Japan) 02 (家宽) - Dyt",
-        "🇺🇸 美国 (United States) 03 (家宽) - Dyt",
-        "🇱🇺 LU 04 (家宽) - Dyt",
-        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Dyt"
+        "🇫🇷 法国 (France) 01 (家宽) - Dyt",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Dyt",
+        "🇱🇺 LU 03 (家宽) - Dyt"
       ],
       "url": "https://www.google.com/generate_204"
     },
