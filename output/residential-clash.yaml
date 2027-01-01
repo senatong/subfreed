@@ -11,21 +11,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 02 (家宽) - Dyt
-  type: vless
-  server: 185.126.66.96
-  port: 24450
-  uuid: cefdbe02-105f-4b6c-89ec-dffae73de9a6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 84-38-184-32.sslip.io
-  network: ws
-  ws-opts:
-    path: /region-2
-    headers:
-      Host: 84-38-184-32.sslip.io
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - Dyt
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Dyt
   type: vmess
   server: 103.225.22.54
   port: 56780
@@ -46,15 +32,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇱🇺 LU 01 (家宽) - Dyt
-  - 🇫🇷 法国 (France) 02 (家宽) - Dyt
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Dyt
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇱🇺 LU 01 (家宽) - Dyt
-  - 🇫🇷 法国 (France) 02 (家宽) - Dyt
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - Dyt
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Dyt
 rules:
 - MATCH,PROXIES
