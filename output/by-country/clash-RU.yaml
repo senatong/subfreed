@@ -5,20 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - Dyt
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 02 - Dyt
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - Dyt
   type: vless
   server: 95.129.236.176
   port: 443
@@ -32,6 +32,13 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
+- name: 🇷🇺 俄罗斯 (Russia) 03 - Dyt
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 04 - Dyt
   type: vless
   server: 91.215.42.128
@@ -47,19 +54,12 @@ proxies:
     headers:
       Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 05 - Dyt
-  type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 06 - Dyt
   type: ss
   server: 136.176.124.9

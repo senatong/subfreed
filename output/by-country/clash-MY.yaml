@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - Dyt
   type: ss
-  server: 152.233.3.33
+  server: 151.244.14.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -20,17 +20,6 @@ proxies:
   udp: true
 - name: 🇲🇾 MY 03 - Dyt
   type: vmess
-  server: 151.244.14.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇾 MY 04 - Dyt
-  type: vmess
   server: 152.233.3.33
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -40,13 +29,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 05 - Dyt
+- name: 🇲🇾 MY 04 - Dyt
   type: ss
-  server: 151.244.14.9
+  server: 152.233.3.33
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇲🇾 MY 05 - Dyt
+  type: vmess
+  server: 151.244.14.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇲🇾 MY 06 - Dyt
   type: vmess
   server: 151.244.14.17
@@ -60,7 +60,7 @@ proxies:
   servername: None
 - name: 🇲🇾 MY 07 - Dyt
   type: vmess
-  server: 151.244.14.17
+  server: 151.244.14.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,7 +68,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.244.14.8
 - name: 🇲🇾 MY 08 - Dyt
   type: vmess
   server: 151.244.14.8
@@ -82,7 +82,7 @@ proxies:
   servername: ''
 - name: 🇲🇾 MY 09 - Dyt
   type: vmess
-  server: 151.244.14.8
+  server: 152.233.3.33
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -90,10 +90,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.14.8
+  servername: ''
 - name: 🇲🇾 MY 10 - Dyt
   type: vmess
-  server: 152.233.3.33
+  server: 151.244.14.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
